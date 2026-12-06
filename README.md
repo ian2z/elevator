@@ -5,11 +5,11 @@ Projeto desenvolvido para a disciplina de **Padrões de Projeto de Software**, i
 ## Informações da Entrega
 * **Disciplina:** Padrões de Projeto de Software
 * **Período:** 2026.2
-* **Professor(a):** [Nome do Professor]
+* **Professor(a):** Alex Sandro da Cunha Rêgo 
 * **Equipe:**
-  * Ian [Sobrenome]
-  * [Integrante 2]
-  * [Integrante 3]
+  * Arthur FElipe
+  * Davi Holanda
+  * Josef Ian
 
 ---
 
