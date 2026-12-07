@@ -38,9 +38,9 @@ O sistema modela a central de comando de um único elevador parametrizável em q
 
 ## Diagrama de Classes
 
-*(Inserir aqui a imagem exportada do PlantUML após a conclusão do código)*
+*(Diagrama não finalizado, aguardando observação do professor.)*
 
-![Diagrama de Classes](docs/diagrama-classes.png)
+![Diagrama de Classes](docs/diagrama-elevador.svg)
 
 ---
 
