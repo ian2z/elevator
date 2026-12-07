@@ -40,7 +40,7 @@ O sistema modela a central de comando de um único elevador parametrizável em q
 
 *(Diagrama não finalizado, aguardando observação do professor.)*
 
-![Diagrama de Classes](docs/diagrama-elevador.svg)
+![Diagrama de Classes](./docs/diagrama-elevator.svg)
 
 ---
 
