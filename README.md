@@ -7,7 +7,7 @@ Projeto desenvolvido para a disciplina de **Padrões de Projeto de Software**, i
 * **Período:** 2026.2
 * **Professor(a):** Alex Sandro da Cunha Rêgo 
 * **Equipe:**
-  * Arthur FElipe
+  * Arthur Felipe
   * Davi Holanda
   * Josef Ian
 
@@ -17,8 +17,8 @@ Projeto desenvolvido para a disciplina de **Padrões de Projeto de Software**, i
 
 O sistema modela a central de comando de um único elevador parametrizável em quantidade de pavimentos (`0` a `n`), capaz de alternar algoritmos de escalonamento (`FCFS`, `SSTF` e `SCAN`) em tempo de execução sem alterar o núcleo de controle. Toda a saída visual (painel, porta e auditoria) é desacoplada da lógica de domínio, eliminando chamadas diretas de `System.out.println()` dentro das regras de negócio.
 
-### Especificação do Requisito 16 (Validação e Auditoria)
-> **RF16:** *O sistema deve validar toda requisição antes de incorporá-la à fila de atendimento — rejeitando pavimentos fora dos limites do edifício, chamadas redundantes ou para o próprio pavimento onde o elevador já se encontra parado com portas abertas — e deve manter um histórico imutável de snapshots de cada transição de estado e movimentação para auditoria completa da simulação.*
+### Especificação do Requisito 16 (Validação e Auditoria de Panes)
+> **RF16:** *O sistema deve validar todas as requisições por meio de uma cadeia de responsabilidade — rejeitando pavimentos fora dos limites do edifício, chamadas redundantes ou para o próprio pavimento onde o elevador já se encontra parado com portas abertas. Sempre que algum elo da cadeia detectar uma falha ou pane operacional, o sistema deve capturar um snapshot imutável (Memento) do estado exato do elevador no momento da ocorrência para diagnóstico e recuperação segura.*
 
 ---
 
@@ -31,8 +31,8 @@ O sistema modela a central de comando de um único elevador parametrizável em q
 | **Chain of Responsibility** | `chain.ValidadorHandler`, `LimiteAndarHandler`, `MesmoAndarHandler`, `DuplicidadeHandler` | Encadeia regras de validação das requisições antes do enfileiramento, isolando exceções de entrada inválida. | RF01, RF03, RF05, RF16 |
 | **Strategy** | `strategy.EscalonamentoStrategy`, `FCFSStrategy`, `SSTFStrategy`, `SCANStrategy` | Permite trocar dinamicamente o algoritmo de priorização de paradas sem modificar a classe `Elevador`. | RF12, RF13, RF14 |
 | **State** | `state.ElevadorState`, `ParadoState`, `SubindoState`, `DescendoState` | Gerencia o ciclo de vida do deslocamento e as regras de abertura/fechamento automático das portas. | RF04, RF05, RF06, RF07, RF08, RF15 |
-| **Observer** | `observer.ElevadorObserver`, `PainelDisplayObserver`, `PortaObserver`, `AuditoriaObserver` | Notifica reativamente o painel, a porta e o registrador de auditoria a cada mudança no elevador (sem `System.out` no domínio). | RF08, RF09, RF10, RNF |
-| **Memento** | `memento.ElevadorMemento`, `HistoricoAuditoria` | Captura e armazena snapshots imutáveis do estado do elevador a cada passo para rastreabilidade e relatório final. | RF16, E3 |
+| **Observer** | `observer.ElevadorObserver`, `PainelDisplayObserver`, `PortaObserver` | Notifica reativamente o painel e a porta a cada movimentação ou mudança de fila no fluxo normal (sem `System.out` no domínio). | RF08, RF09, RF10, RNF |
+| **Memento** | `memento.ElevadorMemento`, `HistoricoAuditoria` | Captura snapshots imutáveis do estado do elevador exclusivamente quando uma pane/erro é interceptado pela cadeia de validação, permitindo inspeção e restauração segura. | RF16, E3 |
 
 ---
 

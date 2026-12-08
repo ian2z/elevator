@@ -14,23 +14,25 @@ package "Domínio / Contexto" #F8F9FA {
         - totalPavimentos : int
         - andarAtual : int
         - portaAberta : boolean
+        - ultimaDirecao : Direcao
+        - alvoAtual : Integer
+        - passoAtual : int
+        - pavimentosPercorridos : int
         - requisicoes : List<Requisicao>
         - estadoAtual : ElevadorState
         - estrategia : EscalonamentoStrategy
         - observers : List<ElevadorObserver>
-        + Elevador(totalPavimentos : int, estrategia : EscalonamentoStrategy)
+        + Elevador(totalPavimentos : int, andarInicial : int, estrategia : EscalonamentoStrategy)
         + adicionarRequisicao(req : Requisicao) : void
         + executarProximoPasso() : void
-        + abrirPorta() : void
-        + fecharPorta() : void
-        + moverParaCima() : void
-        + moverParaBaixo() : void
-        + parar() : void
+        + solicitarAberturaPorta() : void
+        + solicitarFechamentoPorta() : void
         + setEstado(estado : ElevadorState) : void
         + setEstrategia(estrategia : EscalonamentoStrategy) : void
         + registrarObserver(obs : ElevadorObserver) : void
         + notificarObservers(evento : String) : void
-        + criarSnapshot() : ElevadorMemento
+        + criarSnapshot(evento : String) : ElevadorMemento
+        + restaurar(memento : ElevadorMemento) : void
     }
 
     class Requisicao {
@@ -60,9 +62,9 @@ package "Domínio / Contexto" #F8F9FA {
 ' ==========================================
 package "Padrão: Factory" #E3F2FD {
     class SimulacaoFactory {
-        + {static} criarElevador(totalPavimentos : int, tipoEstrategia : String) : Elevador
+        + {static} criarElevador(totalPavimentos : int, andarInicial : int, tipoEstrategia : String) : Elevador
         + {static} criarEstrategia(tipo : String) : EscalonamentoStrategy
-        + {static} criarCadeiaValidacao(totalPavimentos : int) : ValidadorHandler
+        + {static} criarCadeiaValidacao(historico : HistoricoAuditoria) : ValidadorHandler
     }
 }
 
@@ -102,9 +104,11 @@ package "Padrão: Command" #E8F5E9 {
 package "Padrão: Chain of Responsibility" #FFF3E0 {
     abstract class ValidadorHandler {
         # proximo : ValidadorHandler
+        # historico : HistoricoAuditoria
         + setProximo(proximo : ValidadorHandler) : ValidadorHandler
         + {abstract} validar(req : Requisicao, elevador : Elevador) : void
         # passarAdiante(req : Requisicao, elevador : Elevador) : void
+        # registrarPane(elevador : Elevador, motivo : String) : void
     }
 
     class LimiteAndarHandler {
@@ -130,132 +134,4 @@ package "Padrão: Chain of Responsibility" #FFF3E0 {
 ' ==========================================
 package "Padrão: Strategy" #F3E5F5 {
     interface EscalonamentoStrategy {
-        + escolherProximaParada(andarAtual : int, direcaoAtual : Direcao, totalAndares : int, fila : List<Requisicao>) : Integer
-        + getNomeAlgoritmo() : String
-    }
-
-    class FCFSStrategy {
-        + escolherProximaParada(...) : Integer
-    }
-
-    class SSTFStrategy {
-        + escolherProximaParada(...) : Integer
-    }
-
-    class SCANStrategy {
-        + escolherProximaParada(...) : Integer
-    }
-
-    EscalonamentoStrategy <|.. FCFSStrategy
-    EscalonamentoStrategy <|.. SSTFStrategy
-    EscalonamentoStrategy <|.. SCANStrategy
-}
-
-' ==========================================
-' PADRÃO 5: STATE
-' ==========================================
-package "Padrão: State" #FFEBEE {
-    interface ElevadorState {
-        + mover(elevador : Elevador) : void
-        + abrirPorta(elevador : Elevador) : void
-        + fecharPorta(elevador : Elevador) : void
-        + getStatusNome() : String
-    }
-
-    class ParadoState {
-        + mover(elevador : Elevador) : void
-        + abrirPorta(elevador : Elevador) : void
-        + fecharPorta(elevador : Elevador) : void
-    }
-
-    class SubindoState {
-        + mover(elevador : Elevador) : void
-        + abrirPorta(elevador : Elevador) : void
-        + fecharPorta(elevador : Elevador) : void
-    }
-
-    class DescendoState {
-        + mover(elevador : Elevador) : void
-        + abrirPorta(elevador : Elevador) : void
-        + fecharPorta(elevador : Elevador) : void
-    }
-
-    ElevadorState <|.. ParadoState
-    ElevadorState <|.. SubindoState
-    ElevadorState <|.. DescendoState
-}
-
-' ==========================================
-' PADRÃO 6: OBSERVER
-' ==========================================
-package "Padrão: Observer" #E0F7FA {
-    interface ElevadorObserver {
-        + atualizar(elevador : Elevador, evento : String) : void
-    }
-
-    class PainelDisplayObserver {
-        - registrosDisplay : List<String>
-        + atualizar(elevador : Elevador, evento : String) : void
-        + getRegistros() : List<String>
-    }
-
-    class PortaObserver {
-        + atualizar(elevador : Elevador, evento : String) : void
-    }
-
-    class AuditoriaObserver {
-        - historico : HistoricoAuditoria
-        + atualizar(elevador : Elevador, evento : String) : void
-    }
-
-    ElevadorObserver <|.. PainelDisplayObserver
-    ElevadorObserver <|.. PortaObserver
-    ElevadorObserver <|.. AuditoriaObserver
-}
-
-' ==========================================
-' PADRÃO 7: MEMENTO
-' ==========================================
-package "Padrão: Memento" #FFFDE7 {
-    class ElevadorMemento {
-        - passo : int
-        - andarAtual : int
-        - status : String
-        - portaAberta : boolean
-        - filaSnapshot : List<String>
-        - evento : String
-        + getResumoFormatado() : String
-    }
-
-    class HistoricoAuditoria {
-        - snapshots : List<ElevadorMemento>
-        + salvar(memento : ElevadorMemento) : void
-        + getHistorico() : List<ElevadorMemento>
-    }
-
-    HistoricoAuditoria o--> "*" ElevadorMemento
-}
-
-' ==========================================
-' RELACIONAMENTOS ENTRE PACOTES
-' ==========================================
-Elevador *-- "1" ElevadorState : estadoAtual
-Elevador o-- "1" EscalonamentoStrategy : estrategia
-Elevador o-- "*" ElevadorObserver : observers
-Elevador *-- "*" Requisicao : fila
-Elevador ..> ElevadorMemento : cria
-
-Requisicao --> TipoRequisicao
-Requisicao --> Direcao
-
-ChamarAndarCommand --> Elevador
-ChamarAndarCommand --> ValidadorHandler
-ChamarAndarCommand --> Requisicao
-AbrirPortaCommand --> Elevador
-FecharPortaCommand --> Elevador
-
-AuditoriaObserver --> HistoricoAuditoria
-SimulacaoFactory ..> Elevador : instancia
-SimulacaoFactory ..> EscalonamentoStrategy : cria
-SimulacaoFactory ..> ValidadorHandler : monta cadeia
-@enduml
+        + escolherProximaParada(

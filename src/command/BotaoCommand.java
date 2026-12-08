@@ -1,4 +1,7 @@
 package command;
 
-public interface BotaoCOmmand {
+import exception.RequisicaoInvalidaException;
+
+public interface BotaoCommand {
+    void executar() throws RequisicaoInvalidaException;
 }
