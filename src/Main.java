@@ -52,7 +52,7 @@ public class Main {
             }
 
             // 4. Relatório de Auditoria de Panes (Memento capturado apenas nas falhas da Chain)
-            System.out.println("\n=== AUDITORIA DE PANES / EXCEÇÕES (MEMENTO) ===");
+            System.out.println("\n=== AUDITORIA DE PANES ===");
             if (cenario.historico().getHistorico().isEmpty()) {
                 System.out.println("Nenhuma pane ou chamada inválida registrada.");
             } else {

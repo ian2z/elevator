@@ -49,4 +49,9 @@ public class SubindoState implements ElevadorState{
     public  void fecharPorta(Elevador elevador){
         elevador.fecharPortaInterno();
     }
+
+    @Override
+    public String getStatusNome() {
+        return "Subindo";
+    }
 }

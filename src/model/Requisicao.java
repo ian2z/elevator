@@ -47,8 +47,8 @@ public class Requisicao {
 
     @Override
     public String toString() {
-        if (direcao == Direcao.SUBINDO) return andarDestino + "ian, procura um char de seta pra cima!";
-        if (direcao == Direcao.DESCENDO) return andarDestino + "colocar seta pra baixo depois";
+        if (direcao == Direcao.SUBINDO) return andarDestino + "↑";
+        if (direcao == Direcao.DESCENDO) return andarDestino + "↓";
         return String.valueOf(andarDestino);
     }
 
