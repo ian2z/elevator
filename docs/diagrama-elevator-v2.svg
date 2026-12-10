@@ -1,0 +1,637 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentScriptType="application/ecmascript" contentStyleType="text/css" height="1675px" preserveAspectRatio="none" style="width:3092px;height:1675px;" version="1.1" viewBox="0 0 3092 1675" width="3092px" zoomAndPan="magnify"><defs/><g><text fill="#000000" font-family="sans-serif" font-size="18" lengthAdjust="spacing" textLength="510" x="1284.7" y="19.2419">Central de Comando de Elevador - Arquitetura Multi-Pattern</text><!--MD5=[5d4cd377749310b66bf14896f5cd8d9b]
+cluster model--><rect fill="#F8F9FA" height="873.02" style="stroke:#000000;stroke-width:1.5;" width="492" x="108.4" y="788.7858"/><text fill="#000000" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacing" textLength="44" x="332.4" y="805.7518">model</text><!--MD5=[11f03a07a4422c8eb8f650dbf201ac41]
+cluster exception--><rect fill="#FCE4EC" height="108.98" style="stroke:#000000;stroke-width:1.5;" width="304" x="1596.4" y="957.5858"/><text fill="#000000" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacing" textLength="68" x="1714.4" y="974.5518">exception</text><!--MD5=[244a4d632d980a815b4f469b3d7ee243]
+cluster factory (Padrão: Factory)--><rect fill="#E3F2FD" height="138.94" style="stroke:#000000;stroke-width:1.5;" width="500" x="755.4" y="331.4758"/><text fill="#000000" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacing" textLength="172" x="919.4" y="348.4418">factory (Padrão: Factory)</text><!--MD5=[c2150259508ea714544769fa6303a622]
+cluster command (Padrão: Command)--><rect fill="#E8F5E9" height="290.42" style="stroke:#000000;stroke-width:1.5;" width="577" x="131.4" y="191.4958"/><text fill="#000000" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacing" textLength="213" x="313.4" y="208.4618">command (Padrão: Command)</text><!--MD5=[fcc18e32e07f3f95a61506bc3b8a015c]
+cluster chain (Padrão: Chain of Responsibility)--><rect fill="#FFF3E0" height="533.65" style="stroke:#000000;stroke-width:1.5;" width="948" x="624.4" y="532.9158"/><text fill="#000000" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacing" textLength="266" x="965.4" y="549.8818">chain (Padrão: Chain of Responsibility)</text><!--MD5=[fdbae7d0eb51be0cebf25f71ee9638bf]
+cluster strategy (Padrão: Strategy)--><rect fill="#F3E5F5" height="352.45" style="stroke:#000000;stroke-width:1.5;" width="720" x="2366.4" y="1301.8658"/><text fill="#000000" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacing" textLength="188" x="2632.4" y="1318.8318">strategy (Padrão: Strategy)</text><!--MD5=[ab0098a071f906ebd76e40dd5b779800]
+cluster state (Padrão: State)--><rect fill="#FFEBEE" height="382.43" style="stroke:#000000;stroke-width:1.5;" width="760" x="624.4" y="1286.8658"/><text fill="#000000" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacing" textLength="142" x="933.4" y="1303.8318">state (Padrão: State)</text><!--MD5=[0e0a5e31ab6e34434868065636924565]
+cluster observer (Padrão: Observer)--><rect fill="#E0F7FA" height="356.44" style="stroke:#000000;stroke-width:1.5;" width="636" x="1408.4" y="1309.3658"/><text fill="#000000" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacing" textLength="195" x="1628.9" y="1326.3318">observer (Padrão: Observer)</text><!--MD5=[628f907adedf12cb1cd40946f33a3622]
+cluster memento (Padrão: Memento)--><rect fill="#FFFDE7" height="575.25" style="stroke:#000000;stroke-width:1.5;" width="274" x="2068.4" y="931.1158"/><text fill="#000000" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacing" textLength="206" x="2102.4" y="948.0818">memento (Padrão: Memento)</text><!--MD5=[41793ebf2473be711c2d2bac7d4ab610]
+cluster io--><rect fill="#ECEFF1" height="108.98" style="stroke:#000000;stroke-width:1.5;" width="332" x="598.4" y="31.5158"/><text fill="#000000" font-family="sans-serif" font-size="14" font-weight="bold" lengthAdjust="spacing" textLength="13" x="757.9" y="48.4818">io</text><!--MD5=[d5311c1a11b66ed0db701a6800e4e713]
+class Elevador--><rect codeLine="12" fill="#FEFECE" height="392.5834" id="Elevador" style="stroke:#A80036;stroke-width:1.5;" width="459" x="124.9" y="826.7858"/><ellipse cx="325.65" cy="842.7858" fill="#ADD1B2" rx="11" ry="11" style="stroke:#A80036;stroke-width:1.0;"/><path d="M325.1188,849.7077 Q323.3688,849.7077 322.2281,848.9733 Q321.1031,848.2233 320.5406,846.8796 Q319.9938,845.5202 319.9938,843.7233 Q319.9938,841.6921 320.65,840.239 Q321.3063,838.7858 322.5875,838.0046 Q323.8688,837.2233 325.7438,837.2233 Q326.6344,837.2233 327.3063,837.4108 Q327.9781,837.5827 328.6656,837.9265 L327.8531,839.9421 Q327.2281,839.6296 326.6813,839.5046 Q326.15,839.3796 325.6656,839.3796 Q324.4938,839.3796 323.7906,839.9108 Q323.0875,840.4421 322.7906,841.3952 Q322.4938,842.3483 322.4938,843.614 Q322.4938,845.6296 323.2125,846.5983 Q323.9313,847.5515 325.525,847.5515 Q326.1188,847.5515 326.7438,847.3952 Q327.3688,847.239 328.1969,846.864 L328.1969,849.0827 Q327.4625,849.3952 326.6656,849.5515 Q325.8844,849.7077 325.1188,849.7077 Z " fill="#000000"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="49" x="346.15" y="847.4419">Elevador</text><line style="stroke:#A80036;stroke-width:1.5;" x1="125.9" x2="582.9" y1="858.7858" y2="858.7858"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="112" x="130.9" y="874.5448">-totalPavimentos : int</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="85" x="130.9" y="889.5266">-andarAtual : int</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="120" x="130.9" y="904.5085">-portaAberta : boolean</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="126" x="130.9" y="919.4904">-ultimaDirecao : Direcao</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="101" x="130.9" y="934.4723">-alvoAtual : Integer</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="84" x="130.9" y="949.4542">-passoAtual : int</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="150" x="130.9" y="964.4361">-pavimentosPercorridos : int</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="158" x="130.9" y="979.418">-requisicoes : List&lt;Requisicao&gt;</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="147" x="130.9" y="994.3999">-estadoAtual : ElevadorState</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="188" x="130.9" y="1009.3817">-estrategia : EscalonamentoStrategy</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="190" x="130.9" y="1024.3636">-observers : List&lt;ElevadorObserver&gt;</text><line style="stroke:#A80036;stroke-width:1.5;" x1="125.9" x2="582.9" y1="1031.5866" y2="1031.5866"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="356" x="130.9" y="1047.3455">+Elevador(totalPavimentos : int, estrategia : EscalonamentoStrategy)</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="447" x="130.9" y="1062.3274">+Elevador(totalPavimentos : int, andarInicial : int, estrategia : EscalonamentoStrategy)</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="232" x="130.9" y="1077.3093">+adicionarRequisicao(req : Requisicao) : void</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="164" x="130.9" y="1092.2912">+executarProximoPasso() : void</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="161" x="130.9" y="1107.2731">+solicitarAberturaPorta() : void</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="178" x="130.9" y="1122.255">+solicitarFechamentoPorta() : void</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="210" x="130.9" y="1137.2369">+setEstado(estado : ElevadorState) : void</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="295" x="130.9" y="1152.2187">+setEstrategia(estrategia : EscalonamentoStrategy) : void</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="262" x="130.9" y="1167.2006">+registrarObserver(obs : ElevadorObserver) : void</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="219" x="130.9" y="1182.1825">+notificarObservers(evento : String) : void</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="267" x="130.9" y="1197.1644">+criarSnapshot(evento : String) : ElevadorMemento</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="248" x="130.9" y="1212.1463">+restaurar(memento : ElevadorMemento) : void</text><!--MD5=[77ac7417a4c8721f9e2e898f46a7063b]
+class Requisicao--><rect codeLine="38" fill="#FEFECE" height="152.8732" id="Requisicao" style="stroke:#A80036;stroke-width:1.5;" width="152" x="183.4" y="1318.3658"/><ellipse cx="225.4" cy="1334.3658" fill="#ADD1B2" rx="11" ry="11" style="stroke:#A80036;stroke-width:1.0;"/><path d="M224.8687,1341.2877 Q223.1187,1341.2877 221.9781,1340.5533 Q220.8531,1339.8033 220.2906,1338.4596 Q219.7437,1337.1002 219.7437,1335.3033 Q219.7437,1333.2721 220.4,1331.819 Q221.0562,1330.3658 222.3375,1329.5846 Q223.6187,1328.8033 225.4937,1328.8033 Q226.3844,1328.8033 227.0562,1328.9908 Q227.7281,1329.1627 228.4156,1329.5065 L227.6031,1331.5221 Q226.9781,1331.2096 226.4312,1331.0846 Q225.9,1330.9596 225.4156,1330.9596 Q224.2437,1330.9596 223.5406,1331.4908 Q222.8375,1332.0221 222.5406,1332.9752 Q222.2437,1333.9283 222.2437,1335.194 Q222.2437,1337.2096 222.9625,1338.1783 Q223.6812,1339.1315 225.275,1339.1315 Q225.8687,1339.1315 226.4937,1338.9752 Q227.1187,1338.819 227.9469,1338.444 L227.9469,1340.6627 Q227.2125,1340.9752 226.4156,1341.1315 Q225.6344,1341.2877 224.8687,1341.2877 Z " fill="#000000"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="60" x="245.4" y="1339.0219">Requisicao</text><line style="stroke:#A80036;stroke-width:1.5;" x1="184.4" x2="334.4" y1="1350.3658" y2="1350.3658"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="98" x="189.4" y="1366.1248">-andarDestino : int</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="113" x="189.4" y="1381.1066">-tipo : TipoRequisicao</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="92" x="189.4" y="1396.0885">-direcao : Direcao</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="92" x="189.4" y="1411.0704">-timestamp : long</text><line style="stroke:#A80036;stroke-width:1.5;" x1="184.4" x2="334.4" y1="1418.2934" y2="1418.2934"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="124" x="189.4" y="1434.0523">+getAndarDestino() : int</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="118" x="189.4" y="1449.0342">+getDirecao() : Direcao</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="140" x="189.4" y="1464.0161">+getTipo() : TipoRequisicao</text><!--MD5=[b4539321ddebba282f60c98a3eed25ae]
+class TipoRequisicao--><rect codeLine="48" fill="#FEFECE" height="69.9638" id="TipoRequisicao" style="stroke:#A80036;stroke-width:1.5;" width="127" x="156.9" y="1568.3458"/><ellipse cx="176.85" cy="1584.3458" fill="#EB937F" rx="11" ry="11" style="stroke:#A80036;stroke-width:1.0;"/><path d="M173.2094,1590.8458 L173.2094,1578.7052 L180.8656,1578.7052 L180.8656,1580.8302 L175.5844,1580.8302 L175.5844,1583.4865 L180.6,1583.4865 L180.6,1585.6115 L175.5844,1585.6115 L175.5844,1588.7208 L180.8656,1588.7208 L180.8656,1590.8458 L173.2094,1590.8458 Z " fill="#000000"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="84" x="191.95" y="1589.0019">TipoRequisicao</text><line style="stroke:#A80036;stroke-width:1.5;" x1="157.9" x2="282.9" y1="1600.3458" y2="1600.3458"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="91" x="162.9" y="1616.1048">INTERNA_CABINA</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="115" x="162.9" y="1631.0866">EXTERNA_PAVIMENTO</text><!--MD5=[c4b9a13331d361521b6ce1e1e1392856]
+class Direcao--><rect codeLine="53" fill="#FEFECE" height="84.9457" id="Direcao" style="stroke:#A80036;stroke-width:1.5;" width="76" x="319.4" y="1560.8558"/><ellipse cx="334.4" cy="1576.8558" fill="#EB937F" rx="11" ry="11" style="stroke:#A80036;stroke-width:1.0;"/><path d="M330.7594,1583.3558 L330.7594,1571.2152 L338.4156,1571.2152 L338.4156,1573.3402 L333.1344,1573.3402 L333.1344,1575.9965 L338.15,1575.9965 L338.15,1578.1215 L333.1344,1578.1215 L333.1344,1581.2308 L338.4156,1581.2308 L338.4156,1583.3558 L330.7594,1583.3558 Z " fill="#000000"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="44" x="348.4" y="1581.5119">Direcao</text><line style="stroke:#A80036;stroke-width:1.5;" x1="320.4" x2="394.4" y1="1592.8558" y2="1592.8558"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="50" x="325.4" y="1608.6148">SUBINDO</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="58" x="325.4" y="1623.5966">DESCENDO</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="55" x="325.4" y="1638.5785">NENHUMA</text><!--MD5=[0d60db63f561d862d6778200ed856cb7]
+class RequisicaoInvalidaException--><rect codeLine="61" fill="#FEFECE" height="54.9819" id="RequisicaoInvalidaException" style="stroke:#A80036;stroke-width:1.5;" width="271" x="1612.9" y="995.5858"/><ellipse cx="1665.15" cy="1011.5858" fill="#ADD1B2" rx="11" ry="11" style="stroke:#A80036;stroke-width:1.0;"/><path d="M1664.6187,1018.5077 Q1662.8687,1018.5077 1661.7281,1017.7733 Q1660.6031,1017.0233 1660.0406,1015.6796 Q1659.4937,1014.3202 1659.4937,1012.5233 Q1659.4937,1010.4921 1660.15,1009.039 Q1660.8062,1007.5858 1662.0875,1006.8046 Q1663.3687,1006.0233 1665.2437,1006.0233 Q1666.1344,1006.0233 1666.8062,1006.2108 Q1667.4781,1006.3827 1668.1656,1006.7265 L1667.3531,1008.7421 Q1666.7281,1008.4296 1666.1812,1008.3046 Q1665.65,1008.1796 1665.1656,1008.1796 Q1663.9937,1008.1796 1663.2906,1008.7108 Q1662.5875,1009.2421 1662.2906,1010.1952 Q1661.9937,1011.1483 1661.9937,1012.414 Q1661.9937,1014.4296 1662.7125,1015.3983 Q1663.4312,1016.3515 1665.025,1016.3515 Q1665.6187,1016.3515 1666.2437,1016.1952 Q1666.8687,1016.039 1667.6969,1015.664 L1667.6969,1017.8827 Q1666.9625,1018.1952 1666.1656,1018.3515 Q1665.3844,1018.5077 1664.6187,1018.5077 Z " fill="#000000"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="158" x="1685.65" y="1016.2419">RequisicaoInvalidaException</text><line style="stroke:#A80036;stroke-width:1.5;" x1="1613.9" x2="1882.9" y1="1027.5858" y2="1027.5858"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="259" x="1618.9" y="1043.3448">+RequisicaoInvalidaException(mensagem : String)</text><!--MD5=[cf71a37f6339882fdce30a0486f417fd]
+class SimulacaoFactory--><rect codeLine="70" fill="#FEFECE" height="84.9457" id="SimulacaoFactory" style="stroke:#A80036;stroke-width:1.5;" width="468" x="771.4" y="369.4758"/><ellipse cx="951.65" cy="385.4758" fill="#ADD1B2" rx="11" ry="11" style="stroke:#A80036;stroke-width:1.0;"/><path d="M951.1188,392.3977 Q949.3688,392.3977 948.2281,391.6633 Q947.1031,390.9133 946.5406,389.5696 Q945.9938,388.2102 945.9938,386.4133 Q945.9938,384.3821 946.65,382.929 Q947.3063,381.4758 948.5875,380.6946 Q949.8688,379.9133 951.7438,379.9133 Q952.6344,379.9133 953.3063,380.1008 Q953.9781,380.2727 954.6656,380.6165 L953.8531,382.6321 Q953.2281,382.3196 952.6813,382.1946 Q952.15,382.0696 951.6656,382.0696 Q950.4938,382.0696 949.7906,382.6008 Q949.0875,383.1321 948.7906,384.0852 Q948.4938,385.0383 948.4938,386.304 Q948.4938,388.3196 949.2125,389.2883 Q949.9313,390.2415 951.525,390.2415 Q952.1188,390.2415 952.7438,390.0852 Q953.3688,389.929 954.1969,389.554 L954.1969,391.7727 Q953.4625,392.0852 952.6656,392.2415 Q951.8844,392.3977 951.1188,392.3977 Z " fill="#000000"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="99" x="972.15" y="390.1319">SimulacaoFactory</text><line style="stroke:#A80036;stroke-width:1.5;" x1="772.4" x2="1238.4" y1="401.4758" y2="401.4758"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacing" text-decoration="underline" textLength="456" x="777.4" y="417.2348">+criarElevador(totalPavimentos : int, andarInicial : int, tipoEstrategia : String) : Elevador</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacing" text-decoration="underline" textLength="282" x="777.4" y="432.2166">+criarEstrategia(tipo : String) : EscalonamentoStrategy</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacing" text-decoration="underline" textLength="374" x="777.4" y="447.1985">+criarCadeiaValidacao(historico : HistoricoAuditoria) : ValidadorHandler</text><!--MD5=[0456206cb7513d5b3c3d25f4fdec0d3c]
+class BotaoCommand--><rect codeLine="81" fill="#FEFECE" height="54.9819" id="BotaoCommand" style="stroke:#A80036;stroke-width:1.5;" width="121" x="436.9" y="229.4958"/><ellipse cx="451.9" cy="245.4958" fill="#B4A7E5" rx="11" ry="11" style="stroke:#A80036;stroke-width:1.0;"/><path d="M447.9313,251.9958 L447.9313,250.2927 L450.2906,250.0271 L450.2906,241.824 L447.9313,241.5583 L447.9313,239.8552 L455.0719,239.8552 L455.0719,241.5583 L452.65,241.824 L452.65,250.0271 L455.0719,250.2927 L455.0719,251.9958 L447.9313,251.9958 Z " fill="#000000"/><text fill="#000000" font-family="sans-serif" font-size="12" font-style="italic" lengthAdjust="spacing" textLength="89" x="465.9" y="250.1519">BotaoCommand</text><line style="stroke:#A80036;stroke-width:1.5;" x1="437.9" x2="556.9" y1="261.4958" y2="261.4958"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="89" x="442.9" y="277.2548">+executar() : void</text><!--MD5=[f66b42b48b98a9ef39ca16fcc7279db8]
+class ChamarAndarCommand--><rect codeLine="85" fill="#FEFECE" height="107.9276" id="ChamarAndarCommand" style="stroke:#A80036;stroke-width:1.5;" width="169" x="146.9" y="357.9858"/><ellipse cx="161.9" cy="373.9858" fill="#ADD1B2" rx="11" ry="11" style="stroke:#A80036;stroke-width:1.0;"/><path d="M161.3687,380.9077 Q159.6187,380.9077 158.4781,380.1733 Q157.3531,379.4233 156.7906,378.0796 Q156.2437,376.7202 156.2437,374.9233 Q156.2437,372.8921 156.9,371.439 Q157.5562,369.9858 158.8375,369.2046 Q160.1187,368.4233 161.9937,368.4233 Q162.8844,368.4233 163.5562,368.6108 Q164.2281,368.7827 164.9156,369.1265 L164.1031,371.1421 Q163.4781,370.8296 162.9312,370.7046 Q162.4,370.5796 161.9156,370.5796 Q160.7437,370.5796 160.0406,371.1108 Q159.3375,371.6421 159.0406,372.5952 Q158.7437,373.5483 158.7437,374.814 Q158.7437,376.8296 159.4625,377.7983 Q160.1812,378.7515 161.775,378.7515 Q162.3687,378.7515 162.9937,378.5952 Q163.6187,378.439 164.4469,378.064 L164.4469,380.2827 Q163.7125,380.5952 162.9156,380.7515 Q162.1344,380.9077 161.3687,380.9077 Z " fill="#000000"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="137" x="175.9" y="378.6419">ChamarAndarCommand</text><line style="stroke:#A80036;stroke-width:1.5;" x1="147.9" x2="314.9" y1="389.9858" y2="389.9858"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="105" x="152.9" y="405.7448">-elevador : Elevador</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="156" x="152.9" y="420.7266">-validador : ValidadorHandler</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="123" x="152.9" y="435.7085">-requisicao : Requisicao</text><line style="stroke:#A80036;stroke-width:1.5;" x1="147.9" x2="314.9" y1="442.9315" y2="442.9315"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="89" x="152.9" y="458.6904">+executar() : void</text><!--MD5=[1e84c08313e584d75367c44f02e420fd]
+class AbrirPortaCommand--><rect codeLine="92" fill="#FEFECE" height="77.9638" id="AbrirPortaCommand" style="stroke:#A80036;stroke-width:1.5;" width="148" x="351.4" y="372.9658"/><ellipse cx="366.4" cy="388.9658" fill="#ADD1B2" rx="11" ry="11" style="stroke:#A80036;stroke-width:1.0;"/><path d="M365.8688,395.8877 Q364.1188,395.8877 362.9781,395.1533 Q361.8531,394.4033 361.2906,393.0596 Q360.7438,391.7002 360.7438,389.9033 Q360.7438,387.8721 361.4,386.419 Q362.0563,384.9658 363.3375,384.1846 Q364.6188,383.4033 366.4938,383.4033 Q367.3844,383.4033 368.0563,383.5908 Q368.7281,383.7627 369.4156,384.1065 L368.6031,386.1221 Q367.9781,385.8096 367.4313,385.6846 Q366.9,385.5596 366.4156,385.5596 Q365.2438,385.5596 364.5406,386.0908 Q363.8375,386.6221 363.5406,387.5752 Q363.2438,388.5283 363.2438,389.794 Q363.2438,391.8096 363.9625,392.7783 Q364.6813,393.7315 366.275,393.7315 Q366.8688,393.7315 367.4938,393.5752 Q368.1188,393.419 368.9469,393.044 L368.9469,395.2627 Q368.2125,395.5752 367.4156,395.7315 Q366.6344,395.8877 365.8688,395.8877 Z " fill="#000000"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="116" x="380.4" y="393.6219">AbrirPortaCommand</text><line style="stroke:#A80036;stroke-width:1.5;" x1="352.4" x2="498.4" y1="404.9658" y2="404.9658"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="105" x="357.4" y="420.7248">-elevador : Elevador</text><line style="stroke:#A80036;stroke-width:1.5;" x1="352.4" x2="498.4" y1="427.9477" y2="427.9477"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="89" x="357.4" y="443.7066">+executar() : void</text><!--MD5=[7c5647a14094871e4a845705091a8e6d]
+class FecharPortaCommand--><rect codeLine="97" fill="#FEFECE" height="77.9638" id="FecharPortaCommand" style="stroke:#A80036;stroke-width:1.5;" width="158" x="534.4" y="372.9658"/><ellipse cx="549.4" cy="388.9658" fill="#ADD1B2" rx="11" ry="11" style="stroke:#A80036;stroke-width:1.0;"/><path d="M548.8688,395.8877 Q547.1188,395.8877 545.9781,395.1533 Q544.8531,394.4033 544.2906,393.0596 Q543.7438,391.7002 543.7438,389.9033 Q543.7438,387.8721 544.4,386.419 Q545.0563,384.9658 546.3375,384.1846 Q547.6188,383.4033 549.4938,383.4033 Q550.3844,383.4033 551.0563,383.5908 Q551.7281,383.7627 552.4156,384.1065 L551.6031,386.1221 Q550.9781,385.8096 550.4313,385.6846 Q549.9,385.5596 549.4156,385.5596 Q548.2438,385.5596 547.5406,386.0908 Q546.8375,386.6221 546.5406,387.5752 Q546.2438,388.5283 546.2438,389.794 Q546.2438,391.8096 546.9625,392.7783 Q547.6813,393.7315 549.275,393.7315 Q549.8688,393.7315 550.4938,393.5752 Q551.1188,393.419 551.9469,393.044 L551.9469,395.2627 Q551.2125,395.5752 550.4156,395.7315 Q549.6344,395.8877 548.8688,395.8877 Z " fill="#000000"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="126" x="563.4" y="393.6219">FecharPortaCommand</text><line style="stroke:#A80036;stroke-width:1.5;" x1="535.4" x2="691.4" y1="404.9658" y2="404.9658"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="105" x="540.4" y="420.7248">-elevador : Elevador</text><line style="stroke:#A80036;stroke-width:1.5;" x1="535.4" x2="691.4" y1="427.9477" y2="427.9477"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="89" x="540.4" y="443.7066">+executar() : void</text><!--MD5=[80433fe50797bb44b607404684b74456]
+class ValidadorHandler--><rect codeLine="111" fill="#FEFECE" height="152.8732" id="ValidadorHandler" style="stroke:#A80036;stroke-width:1.5;" width="333" x="913.9" y="570.9158"/><ellipse cx="1028.15" cy="586.9158" fill="#A9DCDF" rx="11" ry="11" style="stroke:#A80036;stroke-width:1.0;"/><path d="M1023.3219,592.6658 L1026.6656,580.4783 L1029.8063,580.4783 L1033.1813,592.6658 L1030.7125,592.6658 L1029.9781,589.6502 L1026.4625,589.6502 L1025.7125,592.6658 L1023.3219,592.6658 Z M1027.7281,584.619 L1026.9781,587.619 L1029.4938,587.619 L1028.775,584.619 Q1028.6344,584.0408 1028.5094,583.494 Q1028.3844,582.9315 1028.2438,582.3533 Q1028.1344,582.9315 1027.9938,583.494 Q1027.8531,584.0408 1027.7281,584.619 Z " fill="#000000"/><text fill="#000000" font-family="sans-serif" font-size="12" font-style="italic" lengthAdjust="spacing" textLength="96" x="1048.65" y="591.5719">ValidadorHandler</text><line style="stroke:#A80036;stroke-width:1.5;" x1="914.9" x2="1245.9" y1="602.9158" y2="602.9158"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="154" x="919.9" y="618.6748">#proximo : ValidadorHandler</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="158" x="919.9" y="633.6566">#historico : HistoricoAuditoria</text><line style="stroke:#A80036;stroke-width:1.5;" x1="914.9" x2="1245.9" y1="640.8796" y2="640.8796"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="257" x="919.9" y="656.6385">#ValidadorHandler(historico : HistoricoAuditoria)</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="321" x="919.9" y="671.6204">+setProximo(proximo : ValidadorHandler) : ValidadorHandler</text><text fill="#000000" font-family="sans-serif" font-size="11" font-style="italic" lengthAdjust="spacing" textLength="245" x="919.9" y="686.6023">+validar(req : Requisicao, elevador : Elevador) : void</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="309" x="919.9" y="701.5842">#passarAdiante(req : Requisicao, elevador : Elevador) : void</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="302" x="919.9" y="716.5661">#registrarPane(elevador : Elevador, motivo : String) : void</text><!--MD5=[91a1017e587e601475a68bb9118fd0ab]
+class LimiteAndarHandler--><rect codeLine="121" fill="#FEFECE" height="54.9819" id="LimiteAndarHandler" style="stroke:#A80036;stroke-width:1.5;" width="282" x="640.4" y="995.5858"/><ellipse cx="720.65" cy="1011.5858" fill="#ADD1B2" rx="11" ry="11" style="stroke:#A80036;stroke-width:1.0;"/><path d="M720.1188,1018.5077 Q718.3688,1018.5077 717.2281,1017.7733 Q716.1031,1017.0233 715.5406,1015.6796 Q714.9938,1014.3202 714.9938,1012.5233 Q714.9938,1010.4921 715.65,1009.039 Q716.3063,1007.5858 717.5875,1006.8046 Q718.8688,1006.0233 720.7438,1006.0233 Q721.6344,1006.0233 722.3063,1006.2108 Q722.9781,1006.3827 723.6656,1006.7265 L722.8531,1008.7421 Q722.2281,1008.4296 721.6813,1008.3046 Q721.15,1008.1796 720.6656,1008.1796 Q719.4938,1008.1796 718.7906,1008.7108 Q718.0875,1009.2421 717.7906,1010.1952 Q717.4938,1011.1483 717.4938,1012.414 Q717.4938,1014.4296 718.2125,1015.3983 Q718.9313,1016.3515 720.525,1016.3515 Q721.1188,1016.3515 721.7438,1016.1952 Q722.3688,1016.039 723.1969,1015.664 L723.1969,1017.8827 Q722.4625,1018.1952 721.6656,1018.3515 Q720.8844,1018.5077 720.1188,1018.5077 Z " fill="#000000"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="113" x="741.15" y="1016.2419">LimiteAndarHandler</text><line style="stroke:#A80036;stroke-width:1.5;" x1="641.4" x2="921.4" y1="1027.5858" y2="1027.5858"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="270" x="646.4" y="1043.3448">+validar(req : Requisicao, elevador : Elevador) : void</text><!--MD5=[c37bf65be1d844d05db551cede4d0179]
+class MesmoAndarHandler--><rect codeLine="125" fill="#FEFECE" height="54.9819" id="MesmoAndarHandler" style="stroke:#A80036;stroke-width:1.5;" width="282" x="957.4" y="995.5858"/><ellipse cx="1033.65" cy="1011.5858" fill="#ADD1B2" rx="11" ry="11" style="stroke:#A80036;stroke-width:1.0;"/><path d="M1033.1188,1018.5077 Q1031.3688,1018.5077 1030.2281,1017.7733 Q1029.1031,1017.0233 1028.5406,1015.6796 Q1027.9938,1014.3202 1027.9938,1012.5233 Q1027.9938,1010.4921 1028.65,1009.039 Q1029.3063,1007.5858 1030.5875,1006.8046 Q1031.8688,1006.0233 1033.7438,1006.0233 Q1034.6344,1006.0233 1035.3063,1006.2108 Q1035.9781,1006.3827 1036.6656,1006.7265 L1035.8531,1008.7421 Q1035.2281,1008.4296 1034.6813,1008.3046 Q1034.15,1008.1796 1033.6656,1008.1796 Q1032.4938,1008.1796 1031.7906,1008.7108 Q1031.0875,1009.2421 1030.7906,1010.1952 Q1030.4938,1011.1483 1030.4938,1012.414 Q1030.4938,1014.4296 1031.2125,1015.3983 Q1031.9313,1016.3515 1033.525,1016.3515 Q1034.1188,1016.3515 1034.7438,1016.1952 Q1035.3688,1016.039 1036.1969,1015.664 L1036.1969,1017.8827 Q1035.4625,1018.1952 1034.6656,1018.3515 Q1033.8844,1018.5077 1033.1188,1018.5077 Z " fill="#000000"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="121" x="1054.15" y="1016.2419">MesmoAndarHandler</text><line style="stroke:#A80036;stroke-width:1.5;" x1="958.4" x2="1238.4" y1="1027.5858" y2="1027.5858"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="270" x="963.4" y="1043.3448">+validar(req : Requisicao, elevador : Elevador) : void</text><!--MD5=[647866aad36f05e5c4cbddbf1d4f9390]
+class DuplicidadeHandler--><rect codeLine="129" fill="#FEFECE" height="54.9819" id="DuplicidadeHandler" style="stroke:#A80036;stroke-width:1.5;" width="282" x="1274.4" y="995.5858"/><ellipse cx="1355.65" cy="1011.5858" fill="#ADD1B2" rx="11" ry="11" style="stroke:#A80036;stroke-width:1.0;"/><path d="M1355.1187,1018.5077 Q1353.3687,1018.5077 1352.2281,1017.7733 Q1351.1031,1017.0233 1350.5406,1015.6796 Q1349.9937,1014.3202 1349.9937,1012.5233 Q1349.9937,1010.4921 1350.65,1009.039 Q1351.3062,1007.5858 1352.5875,1006.8046 Q1353.8687,1006.0233 1355.7437,1006.0233 Q1356.6344,1006.0233 1357.3062,1006.2108 Q1357.9781,1006.3827 1358.6656,1006.7265 L1357.8531,1008.7421 Q1357.2281,1008.4296 1356.6812,1008.3046 Q1356.15,1008.1796 1355.6656,1008.1796 Q1354.4937,1008.1796 1353.7906,1008.7108 Q1353.0875,1009.2421 1352.7906,1010.1952 Q1352.4937,1011.1483 1352.4937,1012.414 Q1352.4937,1014.4296 1353.2125,1015.3983 Q1353.9312,1016.3515 1355.525,1016.3515 Q1356.1187,1016.3515 1356.7437,1016.1952 Q1357.3687,1016.039 1358.1969,1015.664 L1358.1969,1017.8827 Q1357.4625,1018.1952 1356.6656,1018.3515 Q1355.8844,1018.5077 1355.1187,1018.5077 Z " fill="#000000"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="111" x="1376.15" y="1016.2419">DuplicidadeHandler</text><line style="stroke:#A80036;stroke-width:1.5;" x1="1275.4" x2="1555.4" y1="1027.5858" y2="1027.5858"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="270" x="1280.4" y="1043.3448">+validar(req : Requisicao, elevador : Elevador) : void</text><!--MD5=[e358fa687fefd65c00dea039b875f682]
+class EscalonamentoStrategy--><rect codeLine="143" fill="#FEFECE" height="69.9638" id="EscalonamentoStrategy" style="stroke:#A80036;stroke-width:1.5;" width="630" x="2406.4" y="1359.8658"/><ellipse cx="2653.65" cy="1375.8658" fill="#B4A7E5" rx="11" ry="11" style="stroke:#A80036;stroke-width:1.0;"/><path d="M2649.6813,1382.3658 L2649.6813,1380.6627 L2652.0406,1380.3971 L2652.0406,1372.194 L2649.6813,1371.9283 L2649.6813,1370.2252 L2656.8219,1370.2252 L2656.8219,1371.9283 L2654.4,1372.194 L2654.4,1380.3971 L2656.8219,1380.6627 L2656.8219,1382.3658 L2649.6813,1382.3658 Z " fill="#000000"/><text fill="#000000" font-family="sans-serif" font-size="12" font-style="italic" lengthAdjust="spacing" textLength="127" x="2674.15" y="1380.5219">EscalonamentoStrategy</text><line style="stroke:#A80036;stroke-width:1.5;" x1="2407.4" x2="3035.4" y1="1391.8658" y2="1391.8658"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="618" x="2412.4" y="1407.6248">+escolherProximaParada(andarAtual : int, direcaoAtual : Direcao, totalPavimentos : int, fila : List&lt;Requisicao&gt;) : Integer</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="154" x="2412.4" y="1422.6066">+getNomeAlgoritmo() : String</text><!--MD5=[ea8a979381da9296f9e6612f95c9b704]
+class FCFSStrategy--><rect codeLine="148" fill="#FEFECE" height="69.9638" id="FCFSStrategy" style="stroke:#A80036;stroke-width:1.5;" width="206" x="2623.4" y="1568.3458"/><ellipse cx="2685.15" cy="1584.3458" fill="#ADD1B2" rx="11" ry="11" style="stroke:#A80036;stroke-width:1.0;"/><path d="M2684.6188,1591.2677 Q2682.8688,1591.2677 2681.7281,1590.5333 Q2680.6031,1589.7833 2680.0406,1588.4396 Q2679.4938,1587.0802 2679.4938,1585.2833 Q2679.4938,1583.2521 2680.15,1581.799 Q2680.8063,1580.3458 2682.0875,1579.5646 Q2683.3688,1578.7833 2685.2438,1578.7833 Q2686.1344,1578.7833 2686.8063,1578.9708 Q2687.4781,1579.1427 2688.1656,1579.4865 L2687.3531,1581.5021 Q2686.7281,1581.1896 2686.1813,1581.0646 Q2685.65,1580.9396 2685.1656,1580.9396 Q2683.9938,1580.9396 2683.2906,1581.4708 Q2682.5875,1582.0021 2682.2906,1582.9552 Q2681.9938,1583.9083 2681.9938,1585.174 Q2681.9938,1587.1896 2682.7125,1588.1583 Q2683.4313,1589.1115 2685.025,1589.1115 Q2685.6188,1589.1115 2686.2438,1588.9552 Q2686.8688,1588.799 2687.6969,1588.424 L2687.6969,1590.6427 Q2686.9625,1590.9552 2686.1656,1591.1115 Q2685.3844,1591.2677 2684.6188,1591.2677 Z " fill="#000000"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="74" x="2705.65" y="1589.0019">FCFSStrategy</text><line style="stroke:#A80036;stroke-width:1.5;" x1="2624.4" x2="2828.4" y1="1600.3458" y2="1600.3458"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="194" x="2629.4" y="1616.1048">+escolherProximaParada(...) : Integer</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="154" x="2629.4" y="1631.0866">+getNomeAlgoritmo() : String</text><!--MD5=[31498a93b534e2cbf0b4c9eda00e72c9]
+class SSTFStrategy--><rect codeLine="153" fill="#FEFECE" height="69.9638" id="SSTFStrategy" style="stroke:#A80036;stroke-width:1.5;" width="206" x="2864.4" y="1568.3458"/><ellipse cx="2926.15" cy="1584.3458" fill="#ADD1B2" rx="11" ry="11" style="stroke:#A80036;stroke-width:1.0;"/><path d="M2925.6188,1591.2677 Q2923.8688,1591.2677 2922.7281,1590.5333 Q2921.6031,1589.7833 2921.0406,1588.4396 Q2920.4938,1587.0802 2920.4938,1585.2833 Q2920.4938,1583.2521 2921.15,1581.799 Q2921.8063,1580.3458 2923.0875,1579.5646 Q2924.3688,1578.7833 2926.2438,1578.7833 Q2927.1344,1578.7833 2927.8063,1578.9708 Q2928.4781,1579.1427 2929.1656,1579.4865 L2928.3531,1581.5021 Q2927.7281,1581.1896 2927.1813,1581.0646 Q2926.65,1580.9396 2926.1656,1580.9396 Q2924.9938,1580.9396 2924.2906,1581.4708 Q2923.5875,1582.0021 2923.2906,1582.9552 Q2922.9938,1583.9083 2922.9938,1585.174 Q2922.9938,1587.1896 2923.7125,1588.1583 Q2924.4313,1589.1115 2926.025,1589.1115 Q2926.6188,1589.1115 2927.2438,1588.9552 Q2927.8688,1588.799 2928.6969,1588.424 L2928.6969,1590.6427 Q2927.9625,1590.9552 2927.1656,1591.1115 Q2926.3844,1591.2677 2925.6188,1591.2677 Z " fill="#000000"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="74" x="2946.65" y="1589.0019">SSTFStrategy</text><line style="stroke:#A80036;stroke-width:1.5;" x1="2865.4" x2="3069.4" y1="1600.3458" y2="1600.3458"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="194" x="2870.4" y="1616.1048">+escolherProximaParada(...) : Integer</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="154" x="2870.4" y="1631.0866">+getNomeAlgoritmo() : String</text><!--MD5=[dbe2b62b7cfda45552c87436d3130b84]
+class SCANStrategy--><rect codeLine="158" fill="#FEFECE" height="69.9638" id="SCANStrategy" style="stroke:#A80036;stroke-width:1.5;" width="206" x="2382.4" y="1568.3458"/><ellipse cx="2441.65" cy="1584.3458" fill="#ADD1B2" rx="11" ry="11" style="stroke:#A80036;stroke-width:1.0;"/><path d="M2441.1188,1591.2677 Q2439.3688,1591.2677 2438.2281,1590.5333 Q2437.1031,1589.7833 2436.5406,1588.4396 Q2435.9938,1587.0802 2435.9938,1585.2833 Q2435.9938,1583.2521 2436.65,1581.799 Q2437.3063,1580.3458 2438.5875,1579.5646 Q2439.8688,1578.7833 2441.7438,1578.7833 Q2442.6344,1578.7833 2443.3063,1578.9708 Q2443.9781,1579.1427 2444.6656,1579.4865 L2443.8531,1581.5021 Q2443.2281,1581.1896 2442.6813,1581.0646 Q2442.15,1580.9396 2441.6656,1580.9396 Q2440.4938,1580.9396 2439.7906,1581.4708 Q2439.0875,1582.0021 2438.7906,1582.9552 Q2438.4938,1583.9083 2438.4938,1585.174 Q2438.4938,1587.1896 2439.2125,1588.1583 Q2439.9313,1589.1115 2441.525,1589.1115 Q2442.1188,1589.1115 2442.7438,1588.9552 Q2443.3688,1588.799 2444.1969,1588.424 L2444.1969,1590.6427 Q2443.4625,1590.9552 2442.6656,1591.1115 Q2441.8844,1591.2677 2441.1188,1591.2677 Z " fill="#000000"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="79" x="2462.15" y="1589.0019">SCANStrategy</text><line style="stroke:#A80036;stroke-width:1.5;" x1="2383.4" x2="2587.4" y1="1600.3458" y2="1600.3458"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="194" x="2388.4" y="1616.1048">+escolherProximaParada(...) : Integer</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="154" x="2388.4" y="1631.0866">+getNomeAlgoritmo() : String</text><!--MD5=[faaafa775344885484f51326e2d69387]
+class ElevadorState--><rect codeLine="172" fill="#FEFECE" height="99.9276" id="ElevadorState" style="stroke:#A80036;stroke-width:1.5;" width="219" x="779.9" y="1344.8658"/><ellipse cx="848.15" cy="1360.8658" fill="#B4A7E5" rx="11" ry="11" style="stroke:#A80036;stroke-width:1.0;"/><path d="M844.1813,1367.3658 L844.1813,1365.6627 L846.5406,1365.3971 L846.5406,1357.194 L844.1813,1356.9283 L844.1813,1355.2252 L851.3219,1355.2252 L851.3219,1356.9283 L848.9,1357.194 L848.9,1365.3971 L851.3219,1365.6627 L851.3219,1367.3658 L844.1813,1367.3658 Z " fill="#000000"/><text fill="#000000" font-family="sans-serif" font-size="12" font-style="italic" lengthAdjust="spacing" textLength="74" x="868.65" y="1365.5219">ElevadorState</text><line style="stroke:#A80036;stroke-width:1.5;" x1="780.9" x2="997.9" y1="1376.8658" y2="1376.8658"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="179" x="785.9" y="1392.6248">+mover(elevador : Elevador) : void</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="200" x="785.9" y="1407.6066">+abrirPorta(elevador : Elevador) : void</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="207" x="785.9" y="1422.5885">+fecharPorta(elevador : Elevador) : void</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="133" x="785.9" y="1437.5704">+getStatusNome() : String</text><!--MD5=[dbfbe33c63250ac20dbe4a5c91e4b04c]
+class ParadoState--><rect codeLine="179" fill="#FEFECE" height="99.9276" id="ParadoState" style="stroke:#A80036;stroke-width:1.5;" width="219" x="894.9" y="1553.3658"/><ellipse cx="965.65" cy="1569.3658" fill="#ADD1B2" rx="11" ry="11" style="stroke:#A80036;stroke-width:1.0;"/><path d="M965.1188,1576.2877 Q963.3688,1576.2877 962.2281,1575.5533 Q961.1031,1574.8033 960.5406,1573.4596 Q959.9938,1572.1002 959.9938,1570.3033 Q959.9938,1568.2721 960.65,1566.819 Q961.3063,1565.3658 962.5875,1564.5846 Q963.8688,1563.8033 965.7438,1563.8033 Q966.6344,1563.8033 967.3063,1563.9908 Q967.9781,1564.1627 968.6656,1564.5065 L967.8531,1566.5221 Q967.2281,1566.2096 966.6813,1566.0846 Q966.15,1565.9596 965.6656,1565.9596 Q964.4938,1565.9596 963.7906,1566.4908 Q963.0875,1567.0221 962.7906,1567.9752 Q962.4938,1568.9283 962.4938,1570.194 Q962.4938,1572.2096 963.2125,1573.1783 Q963.9313,1574.1315 965.525,1574.1315 Q966.1188,1574.1315 966.7438,1573.9752 Q967.3688,1573.819 968.1969,1573.444 L968.1969,1575.6627 Q967.4625,1575.9752 966.6656,1576.1315 Q965.8844,1576.2877 965.1188,1576.2877 Z " fill="#000000"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="69" x="986.15" y="1574.0219">ParadoState</text><line style="stroke:#A80036;stroke-width:1.5;" x1="895.9" x2="1112.9" y1="1585.3658" y2="1585.3658"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="179" x="900.9" y="1601.1248">+mover(elevador : Elevador) : void</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="200" x="900.9" y="1616.1066">+abrirPorta(elevador : Elevador) : void</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="207" x="900.9" y="1631.0885">+fecharPorta(elevador : Elevador) : void</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="133" x="900.9" y="1646.0704">+getStatusNome() : String</text><!--MD5=[99e45347f93e3de0f2066027551bc9b4]
+class SubindoState--><rect codeLine="186" fill="#FEFECE" height="99.9276" id="SubindoState" style="stroke:#A80036;stroke-width:1.5;" width="219" x="1148.9" y="1553.3658"/><ellipse cx="1217.15" cy="1569.3658" fill="#ADD1B2" rx="11" ry="11" style="stroke:#A80036;stroke-width:1.0;"/><path d="M1216.6187,1576.2877 Q1214.8687,1576.2877 1213.7281,1575.5533 Q1212.6031,1574.8033 1212.0406,1573.4596 Q1211.4937,1572.1002 1211.4937,1570.3033 Q1211.4937,1568.2721 1212.15,1566.819 Q1212.8062,1565.3658 1214.0875,1564.5846 Q1215.3687,1563.8033 1217.2437,1563.8033 Q1218.1344,1563.8033 1218.8062,1563.9908 Q1219.4781,1564.1627 1220.1656,1564.5065 L1219.3531,1566.5221 Q1218.7281,1566.2096 1218.1812,1566.0846 Q1217.65,1565.9596 1217.1656,1565.9596 Q1215.9937,1565.9596 1215.2906,1566.4908 Q1214.5875,1567.0221 1214.2906,1567.9752 Q1213.9937,1568.9283 1213.9937,1570.194 Q1213.9937,1572.2096 1214.7125,1573.1783 Q1215.4312,1574.1315 1217.025,1574.1315 Q1217.6187,1574.1315 1218.2437,1573.9752 Q1218.8687,1573.819 1219.6969,1573.444 L1219.6969,1575.6627 Q1218.9625,1575.9752 1218.1656,1576.1315 Q1217.3844,1576.2877 1216.6187,1576.2877 Z " fill="#000000"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="74" x="1237.65" y="1574.0219">SubindoState</text><line style="stroke:#A80036;stroke-width:1.5;" x1="1149.9" x2="1366.9" y1="1585.3658" y2="1585.3658"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="179" x="1154.9" y="1601.1248">+mover(elevador : Elevador) : void</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="200" x="1154.9" y="1616.1066">+abrirPorta(elevador : Elevador) : void</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="207" x="1154.9" y="1631.0885">+fecharPorta(elevador : Elevador) : void</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="133" x="1154.9" y="1646.0704">+getStatusNome() : String</text><!--MD5=[4de39161b6d0108fb9e08106f428ce75]
+class DescendoState--><rect codeLine="193" fill="#FEFECE" height="99.9276" id="DescendoState" style="stroke:#A80036;stroke-width:1.5;" width="219" x="640.9" y="1553.3658"/><ellipse cx="703.65" cy="1569.3658" fill="#ADD1B2" rx="11" ry="11" style="stroke:#A80036;stroke-width:1.0;"/><path d="M703.1188,1576.2877 Q701.3688,1576.2877 700.2281,1575.5533 Q699.1031,1574.8033 698.5406,1573.4596 Q697.9938,1572.1002 697.9938,1570.3033 Q697.9938,1568.2721 698.65,1566.819 Q699.3063,1565.3658 700.5875,1564.5846 Q701.8688,1563.8033 703.7438,1563.8033 Q704.6344,1563.8033 705.3063,1563.9908 Q705.9781,1564.1627 706.6656,1564.5065 L705.8531,1566.5221 Q705.2281,1566.2096 704.6813,1566.0846 Q704.15,1565.9596 703.6656,1565.9596 Q702.4938,1565.9596 701.7906,1566.4908 Q701.0875,1567.0221 700.7906,1567.9752 Q700.4938,1568.9283 700.4938,1570.194 Q700.4938,1572.2096 701.2125,1573.1783 Q701.9313,1574.1315 703.525,1574.1315 Q704.1188,1574.1315 704.7438,1573.9752 Q705.3688,1573.819 706.1969,1573.444 L706.1969,1575.6627 Q705.4625,1575.9752 704.6656,1576.1315 Q703.8844,1576.2877 703.1188,1576.2877 Z " fill="#000000"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="85" x="724.15" y="1574.0219">DescendoState</text><line style="stroke:#A80036;stroke-width:1.5;" x1="641.9" x2="858.9" y1="1585.3658" y2="1585.3658"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="179" x="646.9" y="1601.1248">+mover(elevador : Elevador) : void</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="200" x="646.9" y="1616.1066">+abrirPorta(elevador : Elevador) : void</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="207" x="646.9" y="1631.0885">+fecharPorta(elevador : Elevador) : void</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="133" x="646.9" y="1646.0704">+getStatusNome() : String</text><!--MD5=[2e9d29537084ad70c5b25a61304bc899]
+class ElevadorObserver--><rect codeLine="209" fill="#FEFECE" height="54.9819" id="ElevadorObserver" style="stroke:#A80036;stroke-width:1.5;" width="285" x="1448.9" y="1367.3658"/><ellipse cx="1539.15" cy="1383.3658" fill="#B4A7E5" rx="11" ry="11" style="stroke:#A80036;stroke-width:1.0;"/><path d="M1535.1812,1389.8658 L1535.1812,1388.1627 L1537.5406,1387.8971 L1537.5406,1379.694 L1535.1812,1379.4283 L1535.1812,1377.7252 L1542.3219,1377.7252 L1542.3219,1379.4283 L1539.9,1379.694 L1539.9,1387.8971 L1542.3219,1388.1627 L1542.3219,1389.8658 L1535.1812,1389.8658 Z " fill="#000000"/><text fill="#000000" font-family="sans-serif" font-size="12" font-style="italic" lengthAdjust="spacing" textLength="96" x="1559.65" y="1388.0219">ElevadorObserver</text><line style="stroke:#A80036;stroke-width:1.5;" x1="1449.9" x2="1732.9" y1="1399.3658" y2="1399.3658"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="273" x="1454.9" y="1415.1248">+atualizar(elevador : Elevador, evento : String) : void</text><!--MD5=[7c57b58068eb3a72d0e4767c24292856]
+class PainelDisplayObserver--><rect codeLine="213" fill="#FEFECE" height="92.9457" id="PainelDisplayObserver" style="stroke:#A80036;stroke-width:1.5;" width="285" x="1423.9" y="1556.8558"/><ellipse cx="1498.65" cy="1572.8558" fill="#ADD1B2" rx="11" ry="11" style="stroke:#A80036;stroke-width:1.0;"/><path d="M1498.1187,1579.7777 Q1496.3687,1579.7777 1495.2281,1579.0433 Q1494.1031,1578.2933 1493.5406,1576.9496 Q1492.9937,1575.5902 1492.9937,1573.7933 Q1492.9937,1571.7621 1493.65,1570.309 Q1494.3062,1568.8558 1495.5875,1568.0746 Q1496.8687,1567.2933 1498.7437,1567.2933 Q1499.6344,1567.2933 1500.3062,1567.4808 Q1500.9781,1567.6527 1501.6656,1567.9965 L1500.8531,1570.0121 Q1500.2281,1569.6996 1499.6812,1569.5746 Q1499.15,1569.4496 1498.6656,1569.4496 Q1497.4937,1569.4496 1496.7906,1569.9808 Q1496.0875,1570.5121 1495.7906,1571.4652 Q1495.4937,1572.4183 1495.4937,1573.684 Q1495.4937,1575.6996 1496.2125,1576.6683 Q1496.9312,1577.6215 1498.525,1577.6215 Q1499.1187,1577.6215 1499.7437,1577.4652 Q1500.3687,1577.309 1501.1969,1576.934 L1501.1969,1579.1527 Q1500.4625,1579.4652 1499.6656,1579.6215 Q1498.8844,1579.7777 1498.1187,1579.7777 Z " fill="#000000"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="127" x="1519.15" y="1577.5119">PainelDisplayObserver</text><line style="stroke:#A80036;stroke-width:1.5;" x1="1424.9" x2="1707.9" y1="1588.8558" y2="1588.8558"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="160" x="1429.9" y="1604.6148">-registrosDisplay : List&lt;String&gt;</text><line style="stroke:#A80036;stroke-width:1.5;" x1="1424.9" x2="1707.9" y1="1611.8377" y2="1611.8377"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="273" x="1429.9" y="1627.5966">+atualizar(elevador : Elevador, evento : String) : void</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="149" x="1429.9" y="1642.5785">+getRegistros() : List&lt;String&gt;</text><!--MD5=[ce81a7b46884c8cee96d99eaf0135ae4]
+class PortaObserver--><rect codeLine="219" fill="#FEFECE" height="92.9457" id="PortaObserver" style="stroke:#A80036;stroke-width:1.5;" width="285" x="1743.9" y="1556.8558"/><ellipse cx="1841.15" cy="1572.8558" fill="#ADD1B2" rx="11" ry="11" style="stroke:#A80036;stroke-width:1.0;"/><path d="M1840.6187,1579.7777 Q1838.8687,1579.7777 1837.7281,1579.0433 Q1836.6031,1578.2933 1836.0406,1576.9496 Q1835.4937,1575.5902 1835.4937,1573.7933 Q1835.4937,1571.7621 1836.15,1570.309 Q1836.8062,1568.8558 1838.0875,1568.0746 Q1839.3687,1567.2933 1841.2437,1567.2933 Q1842.1344,1567.2933 1842.8062,1567.4808 Q1843.4781,1567.6527 1844.1656,1567.9965 L1843.3531,1570.0121 Q1842.7281,1569.6996 1842.1812,1569.5746 Q1841.65,1569.4496 1841.1656,1569.4496 Q1839.9937,1569.4496 1839.2906,1569.9808 Q1838.5875,1570.5121 1838.2906,1571.4652 Q1837.9937,1572.4183 1837.9937,1573.684 Q1837.9937,1575.6996 1838.7125,1576.6683 Q1839.4312,1577.6215 1841.025,1577.6215 Q1841.6187,1577.6215 1842.2437,1577.4652 Q1842.8687,1577.309 1843.6969,1576.934 L1843.6969,1579.1527 Q1842.9625,1579.4652 1842.1656,1579.6215 Q1841.3844,1579.7777 1840.6187,1579.7777 Z " fill="#000000"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="82" x="1861.65" y="1577.5119">PortaObserver</text><line style="stroke:#A80036;stroke-width:1.5;" x1="1744.9" x2="2027.9" y1="1588.8558" y2="1588.8558"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="151" x="1749.9" y="1604.6148">-registrosPorta : List&lt;String&gt;</text><line style="stroke:#A80036;stroke-width:1.5;" x1="1744.9" x2="2027.9" y1="1611.8377" y2="1611.8377"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="273" x="1749.9" y="1627.5966">+atualizar(elevador : Elevador, evento : String) : void</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="149" x="1749.9" y="1642.5785">+getRegistros() : List&lt;String&gt;</text><!--MD5=[62df2fbe7e16fb627f94bd00d6e25ea6]
+class ElevadorMemento--><rect codeLine="233" fill="#FEFECE" height="152.8732" id="ElevadorMemento" style="stroke:#A80036;stroke-width:1.5;" width="182" x="2111.4" y="1318.3658"/><ellipse cx="2147.55" cy="1334.3658" fill="#ADD1B2" rx="11" ry="11" style="stroke:#A80036;stroke-width:1.0;"/><path d="M2147.0188,1341.2877 Q2145.2688,1341.2877 2144.1281,1340.5533 Q2143.0031,1339.8033 2142.4406,1338.4596 Q2141.8938,1337.1002 2141.8938,1335.3033 Q2141.8938,1333.2721 2142.55,1331.819 Q2143.2063,1330.3658 2144.4875,1329.5846 Q2145.7688,1328.8033 2147.6438,1328.8033 Q2148.5344,1328.8033 2149.2063,1328.9908 Q2149.8781,1329.1627 2150.5656,1329.5065 L2149.7531,1331.5221 Q2149.1281,1331.2096 2148.5813,1331.0846 Q2148.05,1330.9596 2147.5656,1330.9596 Q2146.3938,1330.9596 2145.6906,1331.4908 Q2144.9875,1332.0221 2144.6906,1332.9752 Q2144.3938,1333.9283 2144.3938,1335.194 Q2144.3938,1337.2096 2145.1125,1338.1783 Q2145.8313,1339.1315 2147.425,1339.1315 Q2148.0188,1339.1315 2148.6438,1338.9752 Q2149.2688,1338.819 2150.0969,1338.444 L2150.0969,1340.6627 Q2149.3625,1340.9752 2148.5656,1341.1315 Q2147.7844,1341.2877 2147.0188,1341.2877 Z " fill="#000000"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="103" x="2166.25" y="1339.0219">ElevadorMemento</text><line style="stroke:#A80036;stroke-width:1.5;" x1="2112.4" x2="2292.4" y1="1350.3658" y2="1350.3658"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="57" x="2117.4" y="1366.1248">-passo : int</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="85" x="2117.4" y="1381.1066">-andarAtual : int</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="76" x="2117.4" y="1396.0885">-status : String</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="120" x="2117.4" y="1411.0704">-portaAberta : boolean</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="140" x="2117.4" y="1426.0523">-filaSnapshot : List&lt;String&gt;</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="81" x="2117.4" y="1441.0342">-evento : String</text><line style="stroke:#A80036;stroke-width:1.5;" x1="2112.4" x2="2292.4" y1="1448.2572" y2="1448.2572"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="170" x="2117.4" y="1464.0161">+getResumoFormatado() : String</text><!--MD5=[e064766b833230058473a239336ee738]
+class HistoricoAuditoria--><rect codeLine="243" fill="#FEFECE" height="107.9276" id="HistoricoAuditoria" style="stroke:#A80036;stroke-width:1.5;" width="242" x="2084.4" y="969.1158"/><ellipse cx="2150.65" cy="985.1158" fill="#ADD1B2" rx="11" ry="11" style="stroke:#A80036;stroke-width:1.0;"/><path d="M2150.1188,992.0377 Q2148.3688,992.0377 2147.2281,991.3033 Q2146.1031,990.5533 2145.5406,989.2096 Q2144.9938,987.8502 2144.9938,986.0533 Q2144.9938,984.0221 2145.65,982.569 Q2146.3063,981.1158 2147.5875,980.3346 Q2148.8688,979.5533 2150.7438,979.5533 Q2151.6344,979.5533 2152.3063,979.7408 Q2152.9781,979.9127 2153.6656,980.2565 L2152.8531,982.2721 Q2152.2281,981.9596 2151.6813,981.8346 Q2151.15,981.7096 2150.6656,981.7096 Q2149.4938,981.7096 2148.7906,982.2408 Q2148.0875,982.7721 2147.7906,983.7252 Q2147.4938,984.6783 2147.4938,985.944 Q2147.4938,987.9596 2148.2125,988.9283 Q2148.9313,989.8815 2150.525,989.8815 Q2151.1188,989.8815 2151.7438,989.7252 Q2152.3688,989.569 2153.1969,989.194 L2153.1969,991.4127 Q2152.4625,991.7252 2151.6656,991.8815 Q2150.8844,992.0377 2150.1188,992.0377 Z " fill="#000000"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="101" x="2171.15" y="989.7719">HistoricoAuditoria</text><line style="stroke:#A80036;stroke-width:1.5;" x1="2085.4" x2="2325.4" y1="1001.1158" y2="1001.1158"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="192" x="2090.4" y="1016.8748">-snapshots : List&lt;ElevadorMemento&gt;</text><line style="stroke:#A80036;stroke-width:1.5;" x1="2085.4" x2="2325.4" y1="1024.0977" y2="1024.0977"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="230" x="2090.4" y="1039.8566">+salvar(memento : ElevadorMemento) : void</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="218" x="2090.4" y="1054.8385">+getUltimoSnapshot() : ElevadorMemento</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacing" textLength="211" x="2090.4" y="1069.8204">+getHistorico() : List&lt;ElevadorMemento&gt;</text><!--MD5=[bfa235084f0c6105d573ecb77f5132e0]
+class LeitorSimulacaoCSV--><rect codeLine="257" fill="#FEFECE" height="54.9819" id="LeitorSimulacaoCSV" style="stroke:#A80036;stroke-width:1.5;" width="300" x="614.4" y="69.5158"/><ellipse cx="704.15" cy="85.5158" fill="#ADD1B2" rx="11" ry="11" style="stroke:#A80036;stroke-width:1.0;"/><path d="M703.6188,92.4377 Q701.8688,92.4377 700.7281,91.7033 Q699.6031,90.9533 699.0406,89.6096 Q698.4938,88.2502 698.4938,86.4533 Q698.4938,84.4221 699.15,82.969 Q699.8063,81.5158 701.0875,80.7346 Q702.3688,79.9533 704.2438,79.9533 Q705.1344,79.9533 705.8063,80.1408 Q706.4781,80.3127 707.1656,80.6565 L706.3531,82.6721 Q705.7281,82.3596 705.1813,82.2346 Q704.65,82.1096 704.1656,82.1096 Q702.9938,82.1096 702.2906,82.6408 Q701.5875,83.1721 701.2906,84.1252 Q700.9938,85.0783 700.9938,86.344 Q700.9938,88.3596 701.7125,89.3283 Q702.4313,90.2815 704.025,90.2815 Q704.6188,90.2815 705.2438,90.1252 Q705.8688,89.969 706.6969,89.594 L706.6969,91.8127 Q705.9625,92.1252 705.1656,92.2815 Q704.3844,92.4377 703.6188,92.4377 Z " fill="#000000"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="112" x="724.65" y="90.1719">LeitorSimulacaoCSV</text><line style="stroke:#A80036;stroke-width:1.5;" x1="615.4" x2="913.4" y1="101.5158" y2="101.5158"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacing" text-decoration="underline" textLength="288" x="620.4" y="117.2748">+carregar(caminhoArquivo : String) : CenarioSimulacao</text><!--MD5=[988b824925aa807a4bdc51469f2db803]
+reverse link BotaoCommand to ChamarAndarCommand--><path codeLine="102" d="M416.89,284.0858 C389.47,294.5358 359.24,307.8358 333.4,323.4758 C317.34,333.2058 301.29,345.4558 286.84,357.6958 " fill="none" id="BotaoCommand-backto-ChamarAndarCommand" style="stroke:#A80036;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/><polygon fill="none" points="414.11,277.6558,435.3,277.3558,418.92,290.7958,414.11,277.6558" style="stroke:#A80036;stroke-width:1.0;"/><!--MD5=[f41f7cef69a16509f0d33f49d3cd5a9d]
+reverse link BotaoCommand to AbrirPortaCommand--><path codeLine="103" d="M475.7,304.0858 C465.41,325.9558 453.25,351.7858 443.47,372.5658 " fill="none" id="BotaoCommand-backto-AbrirPortaCommand" style="stroke:#A80036;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/><polygon fill="none" points="469.37,301.1158,484.22,285.9958,482.03,307.0758,469.37,301.1158" style="stroke:#A80036;stroke-width:1.0;"/><!--MD5=[3e8dc2710606bee933de8267cfb17524]
+reverse link BotaoCommand to FecharPortaCommand--><path codeLine="104" d="M530.58,301.7358 C547.53,324.0858 567.97,351.0358 584.3,372.5658 " fill="none" id="BotaoCommand-backto-FecharPortaCommand" style="stroke:#A80036;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/><polygon fill="none" points="525.03,305.9958,518.52,285.8358,536.19,297.5358,525.03,305.9958" style="stroke:#A80036;stroke-width:1.0;"/><!--MD5=[76eaf88d75a7bc72c81e2fab62eee410]
+reverse link ValidadorHandler to LimiteAndarHandler--><path codeLine="133" d="M977.99,739.0158 C964.49,752.5258 951.25,766.6758 939.4,780.7858 C878.89,852.8958 822.04,949.2258 796.12,995.3058 " fill="none" id="ValidadorHandler-backto-LimiteAndarHandler" style="stroke:#A80036;stroke-width:1.0;"/><polygon fill="none" points="973,734.0958,992.19,725.1158,982.79,744.1058,973,734.0958" style="stroke:#A80036;stroke-width:1.0;"/><!--MD5=[ba03b01f4ce9c3de6c453b606f887d8d]
+reverse link ValidadorHandler to MesmoAndarHandler--><path codeLine="134" d="M1085.07,745.2758 C1089.09,828.7958 1094.63,943.7858 1097.11,995.2658 " fill="none" id="ValidadorHandler-backto-MesmoAndarHandler" style="stroke:#A80036;stroke-width:1.0;"/><polygon fill="none" points="1078.09,745.8058,1084.12,725.4858,1092.07,745.1258,1078.09,745.8058" style="stroke:#A80036;stroke-width:1.0;"/><!--MD5=[cab656373b6dce6e39e37935ac1b3ff9]
+reverse link ValidadorHandler to DuplicidadeHandler--><path codeLine="135" d="M1210.6,737.3758 C1227.14,751.0558 1243.21,765.6758 1257.4,780.7858 C1322.19,849.7658 1377.44,948.4058 1401.91,995.3158 " fill="none" id="ValidadorHandler-backto-DuplicidadeHandler" style="stroke:#A80036;stroke-width:1.0;"/><polygon fill="none" points="1206.36,742.9558,1195.14,724.9858,1215.12,732.0358,1206.36,742.9558" style="stroke:#A80036;stroke-width:1.0;"/><!--MD5=[a3069b8a5b70fbb77f38a0b295af135f]
+link ValidadorHandler to ValidadorHandler--><path codeLine="136" d="M1260.3982,631.2286 C1260.3982,631.2286 1281.9,640.3158 1281.9,647.3458 C1281.9,654.3858 1273.99,659.7158 1261.04,663.3358 " fill="none" id="ValidadorHandler-ValidadorHandler" style="stroke:#A80036;stroke-width:1.0;"/><polygon fill="#A80036" points="1248.66,665.9658,1258.2941,668.0112,1253.5512,664.9283,1256.6341,660.1854,1248.66,665.9658" style="stroke:#A80036;stroke-width:1.0;"/><line style="stroke:#A80036;stroke-width:1.0;" x1="1253.5512" x2="1261.375" y1="664.9283" y2="663.2608"/><polygon fill="#FFFFFF" points="1248.66,628.7358,1253.6982,633.895,1260.3982,631.2286,1255.36,626.0695,1248.66,628.7358" style="stroke:#A80036;stroke-width:1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="51" x="1287.9" y="652.7429">proximo</text><!--MD5=[816da9599ea8e5775088e33869109e0c]
+reverse link EscalonamentoStrategy to FCFSStrategy--><path codeLine="163" d="M2722.72,1449.9958 C2723.63,1487.4658 2724.8,1536.0258 2725.58,1568.1258 " fill="none" id="EscalonamentoStrategy-backto-FCFSStrategy" style="stroke:#A80036;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/><polygon fill="none" points="2715.73,1450.2958,2722.24,1430.1358,2729.72,1449.9558,2715.73,1450.2958" style="stroke:#A80036;stroke-width:1.0;"/><!--MD5=[7ee80205127f0a18070d6334b2371387]
+reverse link EscalonamentoStrategy to SSTFStrategy--><path codeLine="164" d="M2777.65,1442.6858 C2823.01,1480.8458 2885.73,1533.6158 2926.43,1567.8658 " fill="none" id="EscalonamentoStrategy-backto-SSTFStrategy" style="stroke:#A80036;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/><polygon fill="none" points="2773.16,1448.0558,2762.36,1429.8258,2782.17,1437.3458,2773.16,1448.0558" style="stroke:#A80036;stroke-width:1.0;"/><!--MD5=[5beb54d02716f762f52865fef65baee3]
+reverse link EscalonamentoStrategy to SCANStrategy--><path codeLine="165" d="M2667.15,1442.9458 C2623.67,1481.0758 2563.67,1533.6958 2524.71,1567.8658 " fill="none" id="EscalonamentoStrategy-backto-SCANStrategy" style="stroke:#A80036;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/><polygon fill="none" points="2662.43,1437.7758,2682.09,1429.8458,2671.66,1448.2958,2662.43,1437.7758" style="stroke:#A80036;stroke-width:1.0;"/><!--MD5=[e6b96c555e95152d06d6316c95f04427]
+reverse link ElevadorState to ParadoState--><path codeLine="200" d="M926.56,1462.2358 C942.94,1491.7258 961.86,1525.7658 976.94,1552.9158 " fill="none" id="ElevadorState-backto-ParadoState" style="stroke:#A80036;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/><polygon fill="none" points="920.55,1465.8358,916.96,1444.9558,932.79,1459.0358,920.55,1465.8358" style="stroke:#A80036;stroke-width:1.0;"/><!--MD5=[44fcc8acfae587e109924201e354c33a]
+reverse link ElevadorState to SubindoState--><path codeLine="201" d="M994.2,1454.1458 C1049.82,1485.3458 1117.4,1523.2458 1170.29,1552.9158 " fill="none" id="ElevadorState-backto-SubindoState" style="stroke:#A80036;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/><polygon fill="none" points="990.79,1460.2558,976.77,1444.3758,997.64,1448.0458,990.79,1460.2558" style="stroke:#A80036;stroke-width:1.0;"/><!--MD5=[92ba2c10a9b019667f1e79f1ea29854a]
+reverse link ElevadorState to DescendoState--><path codeLine="202" d="M845.06,1461.3958 C825.13,1491.0758 802,1525.5158 783.59,1552.9158 " fill="none" id="ElevadorState-backto-DescendoState" style="stroke:#A80036;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/><polygon fill="none" points="839.18,1457.5858,856.15,1444.8858,850.81,1465.3958,839.18,1457.5858" style="stroke:#A80036;stroke-width:1.0;"/><!--MD5=[d6557dc99d33fcae48944a7bf854213b]
+reverse link ElevadorObserver to PainelDisplayObserver--><path codeLine="225" d="M1585.75,1442.1458 C1581.62,1476.3458 1576.05,1522.4958 1571.94,1556.4758 " fill="none" id="ElevadorObserver-backto-PainelDisplayObserver" style="stroke:#A80036;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/><polygon fill="none" points="1578.76,1441.6758,1588.11,1422.6658,1592.66,1443.3558,1578.76,1441.6758" style="stroke:#A80036;stroke-width:1.0;"/><!--MD5=[4b0fb16b99d978eef64b5c02f5184571]
+reverse link ElevadorObserver to PortaObserver--><path codeLine="226" d="M1645.56,1433.3658 C1695.04,1468.0758 1768.31,1519.4858 1821.04,1556.4758 " fill="none" id="ElevadorObserver-backto-PortaObserver" style="stroke:#A80036;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/><polygon fill="none" points="1641.76,1439.2458,1629.41,1422.0358,1649.8,1427.7858,1641.76,1439.2458" style="stroke:#A80036;stroke-width:1.0;"/><!--MD5=[120cbad1e4ab94bd2aa77b42d12499a0]
+link HistoricoAuditoria to ElevadorMemento--><path codeLine="250" d="M2204.8677,1090.8955 C2204.8677,1090.8955 2203.66,1238.8658 2203.13,1304.2358 " fill="none" id="HistoricoAuditoria-ElevadorMemento" style="stroke:#A80036;stroke-width:1.0;"/><polygon fill="#A80036" points="2203.02,1317.1558,2207.099,1308.1914,2203.064,1312.156,2199.0993,1308.121,2203.02,1317.1558" style="stroke:#A80036;stroke-width:1.0;"/><line style="stroke:#A80036;stroke-width:1.0;" x1="2203.064" x2="2203.13" y1="1312.156" y2="1304.1558"/><polygon fill="#FFFFFF" points="2204.96,1078.8958,2200.914,1084.8649,2204.8677,1090.8955,2208.9137,1084.9264,2204.96,1078.8958" style="stroke:#A80036;stroke-width:1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="7" x="2195.6939" y="1306.3443">*</text><!--MD5=[ee8d2edbda2b920fb1dbe05edfee88a5]
+reverse link Elevador to ElevadorState--><path codeLine="265" d="M595.83,1199.5158 C605.46,1206.2458 615.01,1212.8858 624.4,1219.3658 C687.5,1262.8658 760.36,1310.5258 813.7,1344.9558 " fill="none" id="Elevador-backto-ElevadorState" style="stroke:#A80036;stroke-width:1.0;"/><polygon fill="#A80036" points="585.29,1192.1158,587.9025,1198.8371,595.1115,1199.0107,592.499,1192.2894,585.29,1192.1158" style="stroke:#A80036;stroke-width:1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="72" x="697.51" y="1264.2629">estadoAtual</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="7" x="794.5725" y="1332.9684">1</text><!--MD5=[e447ff347818f87da8a134d5e6700f31]
+reverse link Elevador to EscalonamentoStrategy--><path codeLine="266" d="M597.22,1208.9358 C606.22,1212.7958 615.29,1216.2958 624.4,1219.3658 C754.47,1263.2258 1722.27,1243.5158 1859.4,1249.3658 C2074.27,1258.5358 2130.7,1240.9558 2342.4,1278.8658 C2443.72,1297.0158 2556.19,1333.1058 2632.1,1359.9458 " fill="none" id="Elevador-backto-EscalonamentoStrategy" style="stroke:#A80036;stroke-width:1.0;"/><polygon fill="#FFFFFF" points="585.49,1203.6658,589.3231,1209.7738,596.4355,1208.5847,592.6024,1202.4768,585.49,1203.6658" style="stroke:#A80036;stroke-width:1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="60" x="2273.36" y="1264.2629">estrategia</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="7" x="2605.96" y="1347.964">1</text><!--MD5=[190733469df90c2b053439e1f5b8cb13]
+reverse link Elevador to ElevadorObserver--><path codeLine="267" d="M596.86,1208.0358 C605.98,1212.1758 615.18,1215.9758 624.4,1219.3658 C783.41,1277.8058 1222.15,1230.1558 1384.4,1278.8658 C1449.11,1298.2958 1516.13,1340.0358 1555.77,1367.3858 " fill="none" id="Elevador-backto-ElevadorObserver" style="stroke:#A80036;stroke-width:1.0;"/><polygon fill="#FFFFFF" points="585.39,1202.6058,589.1023,1208.788,596.2367,1207.7389,592.5244,1201.5568,585.39,1202.6058" style="stroke:#A80036;stroke-width:1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="59" x="1328.99" y="1264.2629">observers</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="7" x="1539.2321" y="1355.601">*</text><!--MD5=[8f4a73ced0b68b44a411338a2edd0ef1]
+reverse link Elevador to Requisicao--><path codeLine="268" d="M300.45,1233.8158 C292.64,1264.1858 285.06,1293.6258 278.59,1318.7858 " fill="none" id="Elevador-backto-Requisicao" style="stroke:#A80036;stroke-width:1.0;"/><polygon fill="#A80036" points="303.68,1221.2758,298.3094,1226.088,300.6859,1232.8963,306.0564,1228.0841,303.68,1221.2758" style="stroke:#A80036;stroke-width:1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="17" x="296.6" y="1264.2629">fila</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="7" x="273.3061" y="1306.4775">*</text><!--MD5=[9f98c8815a8ff21c835802e373a189f7]
+link Elevador to ElevadorMemento--><path codeLine="269" d="M584.19,1202.8058 C597.43,1209.0958 610.87,1214.6958 624.4,1219.3658 C705.65,1247.4258 1311.54,1245.5258 1397.4,1249.3658 C1563.67,1256.8158 1605.13,1260.9458 1771.4,1268.3658 C1801.73,1269.7258 2015.71,1268.9558 2044.4,1278.8658 C2068.31,1287.1358 2091.72,1300.3158 2112.87,1314.8458 " fill="none" id="Elevador-to-ElevadorMemento" style="stroke:#A80036;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/><polygon fill="#A80036" points="2116.96,1317.7058,2111.8827,1309.2666,2112.8645,1314.8376,2107.2935,1315.8194,2116.96,1317.7058" style="stroke:#A80036;stroke-width:1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="82" x="1772.4" y="1264.2629">cria / restaura</text><!--MD5=[67ab4529f1c0c50ee4c2314088d1ac65]
+link Requisicao to TipoRequisicao--><path codeLine="271" d="M245.32,1470.0858 C239.49,1501.0658 232.94,1535.7758 228.03,1561.8658 " fill="none" id="Requisicao-to-TipoRequisicao" style="stroke:#A80036;stroke-width:1.0;"/><polygon fill="#A80036" points="227.16,1566.4758,232.7387,1558.3593,228.0745,1561.5602,224.8737,1556.896,227.16,1566.4758" style="stroke:#A80036;stroke-width:1.0;"/><!--MD5=[feb85dd567360458bd6e4481f8ce5126]
+link Requisicao to Direcao--><path codeLine="272" d="M294.78,1470.0858 C308.19,1498.3958 323.07,1529.8258 334.96,1554.9458 " fill="none" id="Requisicao-to-Direcao" style="stroke:#A80036;stroke-width:1.0;"/><polygon fill="#A80036" points="336.96,1559.1558,336.7396,1549.3095,334.8276,1554.6334,329.5036,1552.7213,336.96,1559.1558" style="stroke:#A80036;stroke-width:1.0;"/><!--MD5=[cd4d387933a6ea582e73f3e4081ba64c]
+link ChamarAndarCommand to Elevador--><path codeLine="274" d="M242.16,466.2058 C258,544.6658 288.47,695.5358 313.66,820.3158 " fill="none" id="ChamarAndarCommand-to-Elevador" style="stroke:#A80036;stroke-width:1.0;"/><polygon fill="#A80036" points="314.63,825.1258,316.7496,815.5078,313.6302,820.2268,308.9111,817.1074,314.63,825.1258" style="stroke:#A80036;stroke-width:1.0;"/><!--MD5=[1e450f635aa1a2f040a313d23ae9dbc7]
+link ChamarAndarCommand to ValidadorHandler--><path codeLine="275" d="M291.63,466.3458 C304.67,475.5458 318.91,484.0258 333.4,489.9158 C448.78,536.7758 489.1,501.4758 611.4,524.9158 C710.42,543.8858 819.54,571.7158 907.59,595.9458 " fill="none" id="ChamarAndarCommand-to-ValidadorHandler" style="stroke:#A80036;stroke-width:1.0;"/><polygon fill="#A80036" points="912.17,597.2058,904.5584,590.9558,907.3502,595.8757,902.4302,598.6675,912.17,597.2058" style="stroke:#A80036;stroke-width:1.0;"/><!--MD5=[b2ea19f0b11b8611a5e1d6b49d661e97]
+link ChamarAndarCommand to Requisicao--><path codeLine="276" d="M205.34,466.2458 C144.56,598.2358 6,949.1558 107.4,1219.3658 C122.25,1258.9358 150.63,1295.4058 178.88,1324.6258 " fill="none" id="ChamarAndarCommand-to-Requisicao" style="stroke:#A80036;stroke-width:1.0;"/><polygon fill="#A80036" points="182.35,1328.1758,178.9075,1318.9482,178.8504,1324.6048,173.1938,1324.5476,182.35,1328.1758" style="stroke:#A80036;stroke-width:1.0;"/><!--MD5=[2d929e122d8f027a0ce23f18fffaf1b7]
+link AbrirPortaCommand to Elevador--><path codeLine="277" d="M420.96,451.0558 C412.49,523.7358 393.48,686.8358 377.94,820.1858 " fill="none" id="AbrirPortaCommand-to-Elevador" style="stroke:#A80036;stroke-width:1.0;"/><polygon fill="#A80036" points="377.37,825.0058,382.3956,816.5357,377.955,820.0402,374.4505,815.5996,377.37,825.0058" style="stroke:#A80036;stroke-width:1.0;"/><!--MD5=[e7b1336604a70794b73a52d342b96e10]
+link FecharPortaCommand to Elevador--><path codeLine="278" d="M563.51,451.2058 C541.81,470.7558 518.42,496.4158 505.4,524.9158 C462.5,618.8558 427.77,728.2058 402.49,820.3958 " fill="none" id="FecharPortaCommand-to-Elevador" style="stroke:#A80036;stroke-width:1.0;"/><polygon fill="#A80036" points="401.23,824.9758,407.4533,817.3423,402.5432,820.1514,399.7341,815.2413,401.23,824.9758" style="stroke:#A80036;stroke-width:1.0;"/><!--MD5=[50f852e3b80d190080f6fe7caaea710a]
+link ValidadorHandler to HistoricoAuditoria--><path codeLine="280" d="M1247.18,650.8558 C1417.95,658.9258 1687.75,687.1658 1900.4,780.7858 C1999.47,824.3958 2094.08,908.0258 2150.96,964.4358 " fill="none" id="ValidadorHandler-to-HistoricoAuditoria" style="stroke:#A80036;stroke-width:1.0;"/><polygon fill="#A80036" points="2154.25,967.7158,2150.6959,958.5306,2150.7073,964.1875,2145.0505,964.1989,2154.25,967.7158" style="stroke:#A80036;stroke-width:1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="79" x="1880.96" y="768.6829">registra pane</text><!--MD5=[d9c20594a9c8f62b5e9270e9296ada09]
+link ValidadorHandler to Elevador--><path codeLine="281" d="M913.58,678.0258 C824.04,698.4858 714,731.1458 624.4,780.7858 C602.39,792.9858 580.65,807.2758 559.65,822.6958 " fill="none" id="ValidadorHandler-to-Elevador" style="stroke:#A80036;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/><polygon fill="#A80036" points="555.83,825.5258,565.4424,823.3806,559.847,822.5487,560.6789,816.9533,555.83,825.5258" style="stroke:#A80036;stroke-width:1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="86" x="671.19" y="768.6829">criaSnapshot()</text><!--MD5=[833c286d8017c354de4236fe690ddaf4]
+link ValidadorHandler to RequisicaoInvalidaException--><path codeLine="282" d="M1247.13,664.9358 C1348.35,681.5358 1476.15,714.6858 1572.4,780.7858 C1651.63,835.1958 1708.4,937.3058 1733.69,989.5258 " fill="none" id="ValidadorHandler-to-RequisicaoInvalidaException" style="stroke:#A80036;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/><polygon fill="#A80036" points="1735.82,993.9658,1735.5487,984.1207,1733.6642,989.4545,1728.3305,987.5699,1735.82,993.9658" style="stroke:#A80036;stroke-width:1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="31" x="1550.46" y="768.6829">lança</text><!--MD5=[2271c0d74d262b011c67e82c4a1e5270]
+link SimulacaoFactory to Elevador--><path codeLine="284" d="M844.38,454.8858 C800.31,466.3158 752.53,478.6358 708.4,489.9158 C646.68,505.6758 616.85,482.3958 569.4,524.9158 C499.17,587.8458 532.03,636.8758 495.4,723.7858 C482.05,755.4658 467.2,788.6958 452.3,820.9958 " fill="none" id="SimulacaoFactory-to-Elevador" style="stroke:#A80036;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/><polygon fill="#A80036" points="450.35,825.2258,457.7572,818.7349,452.448,820.6873,450.4956,815.3781,450.35,825.2258" style="stroke:#A80036;stroke-width:1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="53" x="570.4" y="652.7429">instancia</text><!--MD5=[e374a68ac7bcf07cd0e1971dcd872db8]
+link SimulacaoFactory to EscalonamentoStrategy--><path codeLine="285" d="M1239.74,422.9958 C1527.81,446.5958 2018.24,524.6058 2342.4,780.7858 C2546.56,942.1258 2669.21,1245.8658 2707.99,1353.9458 " fill="none" id="SimulacaoFactory-to-EscalonamentoStrategy" style="stroke:#A80036;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/><polygon fill="#A80036" points="2709.59,1358.4458,2710.3526,1348.6266,2707.9192,1353.7333,2702.8125,1351.2999,2709.59,1358.4458" style="stroke:#A80036;stroke-width:1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="21" x="2332.18" y="768.6829">cria</text><!--MD5=[899122dca6d615921f6f4bbd17795845]
+link SimulacaoFactory to ValidadorHandler--><path codeLine="286" d="M1018.81,454.6758 C1028.61,485.1658 1042.22,527.5058 1054.15,564.6358 " fill="none" id="SimulacaoFactory-to-ValidadorHandler" style="stroke:#A80036;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/><polygon fill="#A80036" points="1055.58,569.1058,1056.6083,559.3108,1054.0375,564.3497,1048.9986,561.7789,1055.58,569.1058" style="stroke:#A80036;stroke-width:1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="81" x="1039.41" y="512.8129">monta cadeia</text><!--MD5=[7734be33961cac036963985d0d4a8842]
+link LeitorSimulacaoCSV to SimulacaoFactory--><path codeLine="288" d="M785.16,124.9558 C826.17,178.2058 918.01,297.4658 969.2,363.9358 " fill="none" id="LeitorSimulacaoCSV-to-SimulacaoFactory" style="stroke:#A80036;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/><polygon fill="#A80036" points="972.19,367.8158,969.8698,358.2442,969.1401,363.8538,963.5305,363.1241,972.19,367.8158" style="stroke:#A80036;stroke-width:1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="35" x="908.87" y="262.3829">utiliza</text><!--MD5=[fe9527d0a108a5b0de5aba1830f47bac]
+link LeitorSimulacaoCSV to BotaoCommand--><path codeLine="289" d="M718.81,124.9758 C671.48,152.9858 597.62,196.6858 548.39,225.8158 " fill="none" id="LeitorSimulacaoCSV-to-BotaoCommand" style="stroke:#A80036;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/><polygon fill="#A80036" points="544.11,228.3458,553.8929,227.2077,548.4138,225.8008,549.8207,220.3217,544.11,228.3458" style="stroke:#A80036;stroke-width:1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="53" x="663.67" y="171.3929">instancia</text><!--MD5=[742f5302b57f62280b6e5fa26d5dcd0b]
+@startuml
+skinparam classAttributeIconSize 0
+skinparam packageStyle rectangle
+skinparam shadowing false
+hide empty members
+
+title Central de Comando de Elevador - Arquitetura Multi-Pattern
+
+' ==========================================
+' DOMÍNIO CENTRAL (CONTEXTO)
+' ==========================================
+package "model" #F8F9FA {
+    class Elevador {
+        - totalPavimentos : int
+        - andarAtual : int
+        - portaAberta : boolean
+        - ultimaDirecao : Direcao
+        - alvoAtual : Integer
+        - passoAtual : int
+        - pavimentosPercorridos : int
+        - requisicoes : List<Requisicao>
+        - estadoAtual : ElevadorState
+        - estrategia : EscalonamentoStrategy
+        - observers : List<ElevadorObserver>
+        + Elevador(totalPavimentos : int, estrategia : EscalonamentoStrategy)
+        + Elevador(totalPavimentos : int, andarInicial : int, estrategia : EscalonamentoStrategy)
+        + adicionarRequisicao(req : Requisicao) : void
+        + executarProximoPasso() : void
+        + solicitarAberturaPorta() : void
+        + solicitarFechamentoPorta() : void
+        + setEstado(estado : ElevadorState) : void
+        + setEstrategia(estrategia : EscalonamentoStrategy) : void
+        + registrarObserver(obs : ElevadorObserver) : void
+        + notificarObservers(evento : String) : void
+        + criarSnapshot(evento : String) : ElevadorMemento
+        + restaurar(memento : ElevadorMemento) : void
+    }
+
+    class Requisicao {
+        - andarDestino : int
+        - tipo : TipoRequisicao
+        - direcao : Direcao
+        - timestamp : long
+        + getAndarDestino() : int
+        + getDirecao() : Direcao
+        + getTipo() : TipoRequisicao
+    }
+
+    enum TipoRequisicao {
+        INTERNA_CABINA
+        EXTERNA_PAVIMENTO
+    }
+
+    enum Direcao {
+        SUBINDO
+        DESCENDO
+        NENHUMA
+    }
+}
+
+package "exception" #FCE4EC {
+    class RequisicaoInvalidaException {
+        + RequisicaoInvalidaException(mensagem : String)
+    }
+}
+
+' ==========================================
+' PADRÃO 1: FACTORY
+' ==========================================
+package "factory (Padrão: Factory)" #E3F2FD {
+    class SimulacaoFactory {
+        + {static} criarElevador(totalPavimentos : int, andarInicial : int, tipoEstrategia : String) : Elevador
+        + {static} criarEstrategia(tipo : String) : EscalonamentoStrategy
+        + {static} criarCadeiaValidacao(historico : HistoricoAuditoria) : ValidadorHandler
+    }
+}
+
+' ==========================================
+' PADRÃO 2: COMMAND
+' ==========================================
+package "command (Padrão: Command)" #E8F5E9 {
+    interface BotaoCommand {
+        + executar() : void
+    }
+
+    class ChamarAndarCommand {
+        - elevador : Elevador
+        - validador : ValidadorHandler
+        - requisicao : Requisicao
+        + executar() : void
+    }
+
+    class AbrirPortaCommand {
+        - elevador : Elevador
+        + executar() : void
+    }
+
+    class FecharPortaCommand {
+        - elevador : Elevador
+        + executar() : void
+    }
+
+    BotaoCommand <|.. ChamarAndarCommand
+    BotaoCommand <|.. AbrirPortaCommand
+    BotaoCommand <|.. FecharPortaCommand
+}
+
+' ==========================================
+' PADRÃO 3: CHAIN OF RESPONSIBILITY
+' ==========================================
+package "chain (Padrão: Chain of Responsibility)" #FFF3E0 {
+    abstract class ValidadorHandler {
+        # proximo : ValidadorHandler
+        # historico : HistoricoAuditoria
+        # ValidadorHandler(historico : HistoricoAuditoria)
+        + setProximo(proximo : ValidadorHandler) : ValidadorHandler
+        + {abstract} validar(req : Requisicao, elevador : Elevador) : void
+        # passarAdiante(req : Requisicao, elevador : Elevador) : void
+        # registrarPane(elevador : Elevador, motivo : String) : void
+    }
+
+    class LimiteAndarHandler {
+        + validar(req : Requisicao, elevador : Elevador) : void
+    }
+
+    class MesmoAndarHandler {
+        + validar(req : Requisicao, elevador : Elevador) : void
+    }
+
+    class DuplicidadeHandler {
+        + validar(req : Requisicao, elevador : Elevador) : void
+    }
+
+    ValidadorHandler <|- - LimiteAndarHandler
+    ValidadorHandler <|- - MesmoAndarHandler
+    ValidadorHandler <|- - DuplicidadeHandler
+    ValidadorHandler o- -> ValidadorHandler : proximo
+}
+
+' ==========================================
+' PADRÃO 4: STRATEGY
+' ==========================================
+package "strategy (Padrão: Strategy)" #F3E5F5 {
+    interface EscalonamentoStrategy {
+        + escolherProximaParada(andarAtual : int, direcaoAtual : Direcao, totalPavimentos : int, fila : List<Requisicao>) : Integer
+        + getNomeAlgoritmo() : String
+    }
+
+    class FCFSStrategy {
+        + escolherProximaParada(...) : Integer
+        + getNomeAlgoritmo() : String
+    }
+
+    class SSTFStrategy {
+        + escolherProximaParada(...) : Integer
+        + getNomeAlgoritmo() : String
+    }
+
+    class SCANStrategy {
+        + escolherProximaParada(...) : Integer
+        + getNomeAlgoritmo() : String
+    }
+
+    EscalonamentoStrategy <|.. FCFSStrategy
+    EscalonamentoStrategy <|.. SSTFStrategy
+    EscalonamentoStrategy <|.. SCANStrategy
+}
+
+' ==========================================
+' PADRÃO 5: STATE
+' ==========================================
+package "state (Padrão: State)" #FFEBEE {
+    interface ElevadorState {
+        + mover(elevador : Elevador) : void
+        + abrirPorta(elevador : Elevador) : void
+        + fecharPorta(elevador : Elevador) : void
+        + getStatusNome() : String
+    }
+
+    class ParadoState {
+        + mover(elevador : Elevador) : void
+        + abrirPorta(elevador : Elevador) : void
+        + fecharPorta(elevador : Elevador) : void
+        + getStatusNome() : String
+    }
+
+    class SubindoState {
+        + mover(elevador : Elevador) : void
+        + abrirPorta(elevador : Elevador) : void
+        + fecharPorta(elevador : Elevador) : void
+        + getStatusNome() : String
+    }
+
+    class DescendoState {
+        + mover(elevador : Elevador) : void
+        + abrirPorta(elevador : Elevador) : void
+        + fecharPorta(elevador : Elevador) : void
+        + getStatusNome() : String
+    }
+
+    ElevadorState <|.. ParadoState
+    ElevadorState <|.. SubindoState
+    ElevadorState <|.. DescendoState
+}
+
+' ==========================================
+' PADRÃO 6: OBSERVER
+' ==========================================
+package "observer (Padrão: Observer)" #E0F7FA {
+    interface ElevadorObserver {
+        + atualizar(elevador : Elevador, evento : String) : void
+    }
+
+    class PainelDisplayObserver {
+        - registrosDisplay : List<String>
+        + atualizar(elevador : Elevador, evento : String) : void
+        + getRegistros() : List<String>
+    }
+
+    class PortaObserver {
+        - registrosPorta : List<String>
+        + atualizar(elevador : Elevador, evento : String) : void
+        + getRegistros() : List<String>
+    }
+
+    ElevadorObserver <|.. PainelDisplayObserver
+    ElevadorObserver <|.. PortaObserver
+}
+
+' ==========================================
+' PADRÃO 7: MEMENTO
+' ==========================================
+package "memento (Padrão: Memento)" #FFFDE7 {
+    class ElevadorMemento {
+        - passo : int
+        - andarAtual : int
+        - status : String
+        - portaAberta : boolean
+        - filaSnapshot : List<String>
+        - evento : String
+        + getResumoFormatado() : String
+    }
+
+    class HistoricoAuditoria {
+        - snapshots : List<ElevadorMemento>
+        + salvar(memento : ElevadorMemento) : void
+        + getUltimoSnapshot() : ElevadorMemento
+        + getHistorico() : List<ElevadorMemento>
+    }
+
+    HistoricoAuditoria o- -> "*" ElevadorMemento
+}
+
+' ==========================================
+' ENTRADA E ORQUESTRAÇÃO
+' ==========================================
+package "io" #ECEFF1 {
+    class LeitorSimulacaoCSV {
+        + {static} carregar(caminhoArquivo : String) : CenarioSimulacao
+    }
+}
+
+' ==========================================
+' RELACIONAMENTOS ENTRE PACOTES
+' ==========================================
+Elevador *- - "1" ElevadorState : estadoAtual
+Elevador o- - "1" EscalonamentoStrategy : estrategia
+Elevador o- - "*" ElevadorObserver : observers
+Elevador *- - "*" Requisicao : fila
+Elevador ..> ElevadorMemento : cria / restaura
+
+Requisicao - -> TipoRequisicao
+Requisicao - -> Direcao
+
+ChamarAndarCommand - -> Elevador
+ChamarAndarCommand - -> ValidadorHandler
+ChamarAndarCommand - -> Requisicao
+AbrirPortaCommand - -> Elevador
+FecharPortaCommand - -> Elevador
+
+ValidadorHandler - -> HistoricoAuditoria : registra pane
+ValidadorHandler ..> Elevador : criaSnapshot()
+ValidadorHandler ..> RequisicaoInvalidaException : lança
+
+SimulacaoFactory ..> Elevador : instancia
+SimulacaoFactory ..> EscalonamentoStrategy : cria
+SimulacaoFactory ..> ValidadorHandler : monta cadeia
+
+LeitorSimulacaoCSV ..> SimulacaoFactory : utiliza
+LeitorSimulacaoCSV ..> BotaoCommand : instancia
+@enduml
+
+@startuml
+skinparam classAttributeIconSize 0
+skinparam packageStyle rectangle
+skinparam shadowing false
+hide empty members
+
+title Central de Comando de Elevador - Arquitetura Multi-Pattern
+
+package "model" #F8F9FA {
+    class Elevador {
+        - totalPavimentos : int
+        - andarAtual : int
+        - portaAberta : boolean
+        - ultimaDirecao : Direcao
+        - alvoAtual : Integer
+        - passoAtual : int
+        - pavimentosPercorridos : int
+        - requisicoes : List<Requisicao>
+        - estadoAtual : ElevadorState
+        - estrategia : EscalonamentoStrategy
+        - observers : List<ElevadorObserver>
+        + Elevador(totalPavimentos : int, estrategia : EscalonamentoStrategy)
+        + Elevador(totalPavimentos : int, andarInicial : int, estrategia : EscalonamentoStrategy)
+        + adicionarRequisicao(req : Requisicao) : void
+        + executarProximoPasso() : void
+        + solicitarAberturaPorta() : void
+        + solicitarFechamentoPorta() : void
+        + setEstado(estado : ElevadorState) : void
+        + setEstrategia(estrategia : EscalonamentoStrategy) : void
+        + registrarObserver(obs : ElevadorObserver) : void
+        + notificarObservers(evento : String) : void
+        + criarSnapshot(evento : String) : ElevadorMemento
+        + restaurar(memento : ElevadorMemento) : void
+    }
+
+    class Requisicao {
+        - andarDestino : int
+        - tipo : TipoRequisicao
+        - direcao : Direcao
+        - timestamp : long
+        + getAndarDestino() : int
+        + getDirecao() : Direcao
+        + getTipo() : TipoRequisicao
+    }
+
+    enum TipoRequisicao {
+        INTERNA_CABINA
+        EXTERNA_PAVIMENTO
+    }
+
+    enum Direcao {
+        SUBINDO
+        DESCENDO
+        NENHUMA
+    }
+}
+
+package "exception" #FCE4EC {
+    class RequisicaoInvalidaException {
+        + RequisicaoInvalidaException(mensagem : String)
+    }
+}
+
+package "factory (Padrão: Factory)" #E3F2FD {
+    class SimulacaoFactory {
+        + {static} criarElevador(totalPavimentos : int, andarInicial : int, tipoEstrategia : String) : Elevador
+        + {static} criarEstrategia(tipo : String) : EscalonamentoStrategy
+        + {static} criarCadeiaValidacao(historico : HistoricoAuditoria) : ValidadorHandler
+    }
+}
+
+package "command (Padrão: Command)" #E8F5E9 {
+    interface BotaoCommand {
+        + executar() : void
+    }
+
+    class ChamarAndarCommand {
+        - elevador : Elevador
+        - validador : ValidadorHandler
+        - requisicao : Requisicao
+        + executar() : void
+    }
+
+    class AbrirPortaCommand {
+        - elevador : Elevador
+        + executar() : void
+    }
+
+    class FecharPortaCommand {
+        - elevador : Elevador
+        + executar() : void
+    }
+
+    BotaoCommand <|.. ChamarAndarCommand
+    BotaoCommand <|.. AbrirPortaCommand
+    BotaoCommand <|.. FecharPortaCommand
+}
+
+package "chain (Padrão: Chain of Responsibility)" #FFF3E0 {
+    abstract class ValidadorHandler {
+        # proximo : ValidadorHandler
+        # historico : HistoricoAuditoria
+        # ValidadorHandler(historico : HistoricoAuditoria)
+        + setProximo(proximo : ValidadorHandler) : ValidadorHandler
+        + {abstract} validar(req : Requisicao, elevador : Elevador) : void
+        # passarAdiante(req : Requisicao, elevador : Elevador) : void
+        # registrarPane(elevador : Elevador, motivo : String) : void
+    }
+
+    class LimiteAndarHandler {
+        + validar(req : Requisicao, elevador : Elevador) : void
+    }
+
+    class MesmoAndarHandler {
+        + validar(req : Requisicao, elevador : Elevador) : void
+    }
+
+    class DuplicidadeHandler {
+        + validar(req : Requisicao, elevador : Elevador) : void
+    }
+
+    ValidadorHandler <|- - LimiteAndarHandler
+    ValidadorHandler <|- - MesmoAndarHandler
+    ValidadorHandler <|- - DuplicidadeHandler
+    ValidadorHandler o- -> ValidadorHandler : proximo
+}
+
+package "strategy (Padrão: Strategy)" #F3E5F5 {
+    interface EscalonamentoStrategy {
+        + escolherProximaParada(andarAtual : int, direcaoAtual : Direcao, totalPavimentos : int, fila : List<Requisicao>) : Integer
+        + getNomeAlgoritmo() : String
+    }
+
+    class FCFSStrategy {
+        + escolherProximaParada(...) : Integer
+        + getNomeAlgoritmo() : String
+    }
+
+    class SSTFStrategy {
+        + escolherProximaParada(...) : Integer
+        + getNomeAlgoritmo() : String
+    }
+
+    class SCANStrategy {
+        + escolherProximaParada(...) : Integer
+        + getNomeAlgoritmo() : String
+    }
+
+    EscalonamentoStrategy <|.. FCFSStrategy
+    EscalonamentoStrategy <|.. SSTFStrategy
+    EscalonamentoStrategy <|.. SCANStrategy
+}
+
+package "state (Padrão: State)" #FFEBEE {
+    interface ElevadorState {
+        + mover(elevador : Elevador) : void
+        + abrirPorta(elevador : Elevador) : void
+        + fecharPorta(elevador : Elevador) : void
+        + getStatusNome() : String
+    }
+
+    class ParadoState {
+        + mover(elevador : Elevador) : void
+        + abrirPorta(elevador : Elevador) : void
+        + fecharPorta(elevador : Elevador) : void
+        + getStatusNome() : String
+    }
+
+    class SubindoState {
+        + mover(elevador : Elevador) : void
+        + abrirPorta(elevador : Elevador) : void
+        + fecharPorta(elevador : Elevador) : void
+        + getStatusNome() : String
+    }
+
+    class DescendoState {
+        + mover(elevador : Elevador) : void
+        + abrirPorta(elevador : Elevador) : void
+        + fecharPorta(elevador : Elevador) : void
+        + getStatusNome() : String
+    }
+
+    ElevadorState <|.. ParadoState
+    ElevadorState <|.. SubindoState
+    ElevadorState <|.. DescendoState
+}
+
+package "observer (Padrão: Observer)" #E0F7FA {
+    interface ElevadorObserver {
+        + atualizar(elevador : Elevador, evento : String) : void
+    }
+
+    class PainelDisplayObserver {
+        - registrosDisplay : List<String>
+        + atualizar(elevador : Elevador, evento : String) : void
+        + getRegistros() : List<String>
+    }
+
+    class PortaObserver {
+        - registrosPorta : List<String>
+        + atualizar(elevador : Elevador, evento : String) : void
+        + getRegistros() : List<String>
+    }
+
+    ElevadorObserver <|.. PainelDisplayObserver
+    ElevadorObserver <|.. PortaObserver
+}
+
+package "memento (Padrão: Memento)" #FFFDE7 {
+    class ElevadorMemento {
+        - passo : int
+        - andarAtual : int
+        - status : String
+        - portaAberta : boolean
+        - filaSnapshot : List<String>
+        - evento : String
+        + getResumoFormatado() : String
+    }
+
+    class HistoricoAuditoria {
+        - snapshots : List<ElevadorMemento>
+        + salvar(memento : ElevadorMemento) : void
+        + getUltimoSnapshot() : ElevadorMemento
+        + getHistorico() : List<ElevadorMemento>
+    }
+
+    HistoricoAuditoria o- -> "*" ElevadorMemento
+}
+
+package "io" #ECEFF1 {
+    class LeitorSimulacaoCSV {
+        + {static} carregar(caminhoArquivo : String) : CenarioSimulacao
+    }
+}
+
+Elevador *- - "1" ElevadorState : estadoAtual
+Elevador o- - "1" EscalonamentoStrategy : estrategia
+Elevador o- - "*" ElevadorObserver : observers
+Elevador *- - "*" Requisicao : fila
+Elevador ..> ElevadorMemento : cria / restaura
+
+Requisicao - -> TipoRequisicao
+Requisicao - -> Direcao
+
+ChamarAndarCommand - -> Elevador
+ChamarAndarCommand - -> ValidadorHandler
+ChamarAndarCommand - -> Requisicao
+AbrirPortaCommand - -> Elevador
+FecharPortaCommand - -> Elevador
+
+ValidadorHandler - -> HistoricoAuditoria : registra pane
+ValidadorHandler ..> Elevador : criaSnapshot()
+ValidadorHandler ..> RequisicaoInvalidaException : lança
+
+SimulacaoFactory ..> Elevador : instancia
+SimulacaoFactory ..> EscalonamentoStrategy : cria
+SimulacaoFactory ..> ValidadorHandler : monta cadeia
+
+LeitorSimulacaoCSV ..> SimulacaoFactory : utiliza
+LeitorSimulacaoCSV ..> BotaoCommand : instancia
+@enduml
+
+PlantUML version 1.2021.00(Sun Jan 10 07:25:05 BRT 2021)
+(MIT source distribution)
+Java Runtime: OpenJDK Runtime Environment
+JVM: OpenJDK 64-Bit Server VM
+Default Encoding: UTF-8
+Language: en
+Country: US
+--></g></svg>

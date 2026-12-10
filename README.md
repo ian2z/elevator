@@ -5,7 +5,7 @@ Projeto desenvolvido para a disciplina de **Padrões de Projeto de Software**, i
 ## Informações da Entrega
 * **Disciplina:** Padrões de Projeto de Software
 * **Período:** 2026.2
-* **Professor(a):** Alex Sandro da Cunha Rêgo 
+* **Professor(a):** Alex Sandro da Cunha Rêgo
 * **Equipe:**
   * Arthur Felipe
   * Davi Holanda
@@ -38,9 +38,32 @@ O sistema modela a central de comando de um único elevador parametrizável em q
 
 ## Diagrama de Classes
 
-*(Diagrama não finalizado, aguardando observação do professor.)*
+![Diagrama de Classes](./docs/diagrama-elevator-v2.svg)
 
-![Diagrama de Classes](./docs/diagrama-elevator.svg)
+---
+
+## Estrutura de Pacotes e Classes
+
+```text
+central-comando-elevador/
+├── dados/
+│   └── cenario_base.csv
+├── docs/
+│   └── diagrama-elevator.svg
+├── src/
+│   ├── chain/      # ValidadorHandler, LimiteAndarHandler, MesmoAndarHandler, DuplicidadeHandler
+│   ├── command/    # BotaoCommand, ChamarAndarCommand, AbrirPortaCommand, FecharPortaCommand
+│   ├── exception/  # RequisicaoInvalidaException
+│   ├── factory/    # SimulacaoFactory
+│   ├── io/         # LeitorSimulacaoCSV
+│   ├── memento/    # ElevadorMemento, HistoricoAuditoria
+│   ├── model/      # Elevador, Requisicao, Direcao, TipoRequisicao
+│   ├── observer/   # ElevadorObserver, PainelDisplayObserver, PortaObserver
+│   ├── state/      # ElevadorState, ParadoState, SubindoState, DescendoState
+│   ├── strategy/   # EscalonamentoStrategy, FCFSStrategy, SSTFStrategy, SCANStrategy
+│   └── Main.java   # Ponto de entrada e única camada com saída em console
+└── README.md
+```
 
 ---
 
@@ -63,3 +86,49 @@ INTERNA;1
 INTERNA;8
 EXTERNA;3;SUBINDO
 EXTERNA;7;DESCENDO
+INTERNA;15
+INTERNA;8
+```
+> *Nota:* Por padrão (RF01), o elevador inicia parado no térreo (`0`). O parâmetro `<andarInicial>` na linha `CONFIG` permite reproduzir o cenário base da documentação (que parte do pavimento `5` no RF13). As linhas `INTERNA;15` e `INTERNA;8` (duplicada) demonstram a interceptação de panes pela *Chain of Responsibility* e a captura de *snapshots* pelo *Memento* (RF16).
+
+---
+
+## Como Compilar e Executar (Requisito E2)
+
+**Pré-requisito:** Java JDK 17 ou superior instalado (projeto em Java puro, sem dependências externas).
+
+1. **Clonar o repositório:**
+   ```bash
+   #comando já adiantado abaixo, caso seja em https:
+   git clone https://github.com/ian2z/elevator
+   cd central-comando-elevador
+   ```
+
+2. **Compilar o projeto:**
+   ```bash
+   mkdir -p bin
+   javac -d bin -sourcepath src src/Main.java
+   ```
+
+3. **Executar a simulação:**
+   ```bash
+   java -cp bin Main dados/cenario_base.csv
+   ```
+   *(Caso nenhum argumento seja informado, o sistema carrega automaticamente `dados/cenario_base.csv`.)*
+
+---
+
+## Rastreabilidade dos Requisitos
+
+| ID | Requisito | Como foi Resolvido |
+| :--- | :--- | :--- |
+| **RF01** | Elevador único, pavimentos parametrizáveis (`0` a `n`), inicia parado no térreo. | Construtor de `Elevador` (com `totalPavimentos` imutável) + `SimulacaoFactory` + `ParadoState`. |
+| **RF02 - RF03** | Botões internos de andares e de abrir/fechar porta. | `ChamarAndarCommand`, `AbrirPortaCommand` e `FecharPortaCommand`. |
+| **RF04 - RF08** | Parado com porta aberta; fecha ao mover; abre automaticamente ao chegar. | Regras de transição encapsuladas em `ParadoState`, `SubindoState` e `DescendoState`. |
+| **RF09 - RF10** | Atualização do painel com status, andar atual e fila de requisições. | `PainelDisplayObserver` e `PortaObserver` notificados via `ElevadorObserver`. |
+| **RF11** | Requisições externas nos pavimentos (subir/descer). | `Requisicao` com `TipoRequisicao.EXTERNA_PAVIMENTO` e enum `Direcao`. |
+| **RF12 - RF14** | Algoritmos FCFS, SSTF e SCAN intercambiáveis em tempo de execução. | Interface `EscalonamentoStrategy` (`FCFSStrategy`, `SSTFStrategy`, `SCANStrategy`) e `elevador.setEstrategia(...)`. |
+| **RF15** | Permanece parado no último andar atendido quando a fila esvazia. | Transição automática para `ParadoState` em `SubindoState` e `DescendoState` ao esvaziar a fila. |
+| **RF16** | Validação encadeada de chamadas e snapshot em caso de pane. | `ValidadorHandler` (Chain of Responsibility) dispara `ElevadorMemento` (Memento) sob demanda nas falhas. |
+| **RNF** | Sem `System.out.println()` nos métodos de domínio; SOLID e exceções. | Saída isolada em `Main.java` consumindo os registros dos `Observers` e do `HistoricoAuditoria`; exceções via `RequisicaoInvalidaException`. |
+| **E1 - E3** | Povoamento automático via CSV, execução simples e simulação organizada. | `LeitorSimulacaoCSV` com caminho relativo (`dados/cenario_base.csv`) e relatório estruturado ao final da execução. |6
