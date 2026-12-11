@@ -23,7 +23,10 @@ public class Main {
             elevador.registrarObserver(painelObserver);
             elevador.registrarObserver(portaObserver);
 
-            // 1. Dispara os comandos carregados do CSV (Command -> Chain -> Memento em caso de pane)
+            /*
+            Dispara os comandos carregados dentro do arquivo CSV com o command
+            Verifica com o chain um caso de pane, caso positivo, ativa o memento
+            */
             for (BotaoCommand cmd : cenario.comandos()) {
                 try {
                     cmd.executar();
@@ -31,16 +34,20 @@ public class Main {
                     System.out.println("[ALERTA DE PANE/VALIDAÇÃO] " + e.getMessage());
                 }
             }
-
-            // 2. Executa o loop de deslocamento até atender toda a fila (Req. 15)
+            /*
+            Executa o loop de deslocamento até atender toda a fila
+            Funcionalidade referente ao Req. 15
+            */
             int limiteSeguranca = 1000;
             int ciclos = 0;
             while (!elevador.getRequisicoes().isEmpty() && ciclos < limiteSeguranca) {
                 elevador.executarProximoPasso();
                 ciclos++;
             }
-
-            // 3. Exibição dos logs capturados pelos Observers (Req. 9, 10 e RNF)
+            /*
+            Exibição dos logs capturados pelos observers
+            Funcionalidade referente aos req. 9, 10 e RNF
+            */
             System.out.println("\n=== HISTÓRICO DO PAINEL DO ELEVADOR ===");
             for (String quadro : painelObserver.getRegistros()) {
                 System.out.println(quadro);
@@ -50,8 +57,10 @@ public class Main {
             for (String logPorta : portaObserver.getRegistros()) {
                 System.out.println(" - " + logPorta);
             }
-
-            // 4. Relatório de Auditoria de Panes (Memento capturado apenas nas falhas da Chain)
+            /*
+            Registra o ralatório de Auditoria de Panes
+            O memento é acionado APENAS nas falhas relatadas pelochain
+            */
             System.out.println("\n=== AUDITORIA DE PANES ===");
             if (cenario.historico().getHistorico().isEmpty()) {
                 System.out.println("Nenhuma pane ou chamada inválida registrada.");
@@ -60,8 +69,10 @@ public class Main {
                     System.out.println(m.getResumoFormatado());
                 }
             }
-
-            // 5. Métricas finais do algoritmo (Req. 13)
+            /*
+            Méttricas finais do algoritmo
+            Funcionalidade referente ao req. 13
+            */
             System.out.println("\n=== RESUMO DA SIMULAÇÃO ===");
             System.out.println("Algoritmo utilizado   : " + elevador.getEstrategia().getNomeAlgoritmo());
             System.out.println("Pavimento final       : " + elevador.getAndarAtual() + " (" + elevador.getEstadoAtual().getStatusNome() + ")");
